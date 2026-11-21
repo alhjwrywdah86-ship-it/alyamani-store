@@ -393,6 +393,7 @@
       box-shadow: 0 16px 36px rgba(0, 0, 0, 0.5), var(--shadow-gold);
     }
 
+    /* الإطار الافتراضي للصور المناسبة حالياً */
     .product-media-box {
       width: 100%;
       aspect-ratio: 1 / 1;
@@ -408,6 +409,17 @@
       width: 100%;
       height: 100%;
       object-fit: contain;
+      object-position: center;
+    }
+
+    /* ضبط خاص للبطاقات الـ5 الأفقية لضمان ملاءمة الإطار دون فراغات أو تصغير زائد */
+    .product-media-box.landscape-card {
+      aspect-ratio: 16 / 10;
+      background: #081224;
+    }
+
+    .product-media-box.landscape-card .product-image {
+      object-fit: cover;
       object-position: center;
     }
 
@@ -736,7 +748,7 @@
       background: var(--bg-card);
       border: 1.5px solid var(--gold);
       border-radius: var(--radius-lg);
-      max-width: 600px;
+      max-width: 620px;
       width: 100%;
       max-height: 90vh;
       overflow-y: auto;
@@ -762,8 +774,8 @@
 
     .modal-card img {
       width: 100%;
-      aspect-ratio: 1 / 1;
-      max-height: 400px;
+      aspect-ratio: 16 / 10;
+      max-height: 380px;
       object-fit: contain;
       background: #060e1b;
       border-radius: 12px;
@@ -1034,7 +1046,7 @@
 
         <!-- 4. شيت متابعة العملاء والمبيعات بالعمولة -->
         <article class="product-card" data-cat="sheets">
-          <div class="product-media-box">
+          <div class="product-media-box landscape-card">
             <img
               class="product-image"
               src="images/sales-crm.jpg"
@@ -1146,7 +1158,7 @@
 
         <!-- 6. شيت إدارة المخزون وحساب صافي الربح للمتاجر الإلكترونية -->
         <article class="product-card" data-cat="sheets">
-          <div class="product-media-box">
+          <div class="product-media-box landscape-card">
             <img
               class="product-image"
               src="images/profit-tracker.jpg"
@@ -1232,7 +1244,7 @@
 
         <!-- حزمة التحرر من إدمان الهاتف -->
         <article class="product-card" data-cat="books">
-          <div class="product-media-box">
+          <div class="product-media-box landscape-card">
             <img
               class="product-image"
               src="images/phone-detox.jpg"
@@ -1277,7 +1289,7 @@
 
         <!-- خدمة السيرة الذاتية والموقع الشخصي -->
         <article class="product-card" data-cat="services">
-          <div class="product-media-box">
+          <div class="product-media-box landscape-card">
             <img
               class="product-image"
               src="images/cv-website-service.jpg"
@@ -1552,4 +1564,4 @@
   </script>
 
 </body>
-    </html>
+</html>
