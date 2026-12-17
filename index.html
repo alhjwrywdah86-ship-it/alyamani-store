@@ -846,6 +846,33 @@
         padding: 42px 0;
       }
     }
+  
+    /* ===== تحسينات الواجهة ===== */
+    section[id] { scroll-margin-top: 110px; }
+    header .navbar { padding-top: 6px; padding-bottom: 6px; gap: 6px; }
+    .brand img { width: 40px; height: 40px; }
+    .brand-name { font-size: 16px; }
+    .brand-name small { font-size: 9px; }
+    @media (max-width: 768px) {
+      header .navbar { flex-direction: column; min-height: 0; height: auto; }
+      header nav { flex-wrap: nowrap; justify-content: safe center; width: 100%; max-width: 100%; overflow-x: auto; gap: 2px; scrollbar-width: none; }
+      header nav a { white-space: nowrap; font-size: 12.5px; padding: 4px 7px; }
+      .filter-tabs { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; padding: 4px 2px 10px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+      .filter-btn { flex: 0 0 auto; white-space: nowrap; }
+      .whatsapp-float { width: 46px; height: 46px; bottom: 14px; left: 12px; }
+    }
+    .product-card { border-radius: 20px; box-shadow: 0 8px 24px rgba(0,0,0,.35); }
+    .product-card:active { transform: scale(.99); }
+    .product-info h3 { line-height: 1.55; }
+    .product-price { color: var(--gold-bright); font-weight: 800; }
+    .order-button { border-radius: 14px; box-shadow: 0 6px 16px rgba(214,166,56,.28); }
+    .preview-link-btn { border-radius: 12px; }
+    /* وميض خفيف مكان الصورة أثناء التحميل */
+    .product-media-box { background: linear-gradient(100deg, #0a1526 30%, #172a48 50%, #0a1526 70%); background-size: 300% 100%; animation: shimmer 1.6s linear infinite; }
+    .product-media-box.loaded { animation: none; background: #060e1b; }
+    .product-media-box.landscape-card:not(.loaded) { min-height: 210px; }
+    @keyframes shimmer { from { background-position: 100% 0; } to { background-position: 0 0; } }
+    @media (prefers-reduced-motion: reduce) { .product-media-box { animation: none; } }
   </style>
 </head>
 
@@ -877,7 +904,7 @@
     <div class="container">
       <div class="hero-banner-wrap">
         <img
-          class="hero-banner"
+          class="hero-banner" fetchpriority="high" decoding="async"
           src="images/hero-banner.jpg"
           alt="الواجهة الرئيسية لمتجر اليماني"
         />
@@ -932,7 +959,7 @@
         <!-- 1. نظام المحاسب الآلي والمخزون (Automated Accountant & Inventory) -->
         <article class="product-card" data-cat="sheets">
           <div class="product-media-box">
-            <img
+            <img decoding="async" loading="eager"
               class="product-image"
               src="images/automated-accountant.jpg"
               alt="نظام المحاسب الآلي والمخزون Automated Accountant & Inventory"
@@ -975,7 +1002,7 @@
         <!-- 2. متتبع التجارة الإلكترونية الذكي الاحترافي – القالب الرئيسي -->
         <article class="product-card" data-cat="sheets">
           <div class="product-media-box">
-            <img
+            <img decoding="async" loading="lazy"
               class="product-image"
               src="images/ecommerce-tracker-pro.jpg"
               alt="متتبع التجارة الإلكترونية الذكي الاحترافي SMART E-COMMERCE TRACKER PRO"
@@ -1018,7 +1045,7 @@
         <!-- 3. قالب إدارة ميزانية الإعلانات وحساب العائد ROAS & Ad Spend Tracker -->
         <article class="product-card" data-cat="sheets">
           <div class="product-media-box">
-            <img
+            <img decoding="async" loading="lazy"
               class="product-image"
               src="images/roas-ad-spend-template.jpg"
               alt="قالب إدارة ميزانية الإعلانات وحساب العائد ROAS & Ad Spend Tracker"
@@ -1061,7 +1088,7 @@
         <!-- 4. شيت متابعة العملاء والمبيعات بالعمولة -->
         <article class="product-card" data-cat="sheets">
           <div class="product-media-box landscape-card">
-            <img
+            <img decoding="async" loading="lazy"
               class="product-image"
               src="images/sales-crm.jpg"
               alt="شيت متابعة العملاء والمبيعات بالعمولة"
@@ -1104,7 +1131,7 @@
         <!-- 5. AI E-COMMERCE TOOLKIT - Business Dashboard -->
         <article class="product-card" data-cat="sheets">
           <div class="product-media-box">
-            <img
+            <img decoding="async" loading="lazy"
               class="product-image"
               src="images/ai-ecommerce-dashboard.jpg"
               alt="AI E-COMMERCE TOOLKIT - Business Dashboard"
@@ -1173,7 +1200,7 @@
         <!-- 6. شيت إدارة المخزون وحساب صافي الربح للمتاجر الإلكترونية -->
         <article class="product-card" data-cat="sheets">
           <div class="product-media-box landscape-card">
-            <img
+            <img decoding="async" loading="lazy"
               class="product-image"
               src="images/profit-tracker.jpg"
               alt="شيت إدارة المخزون وحساب صافي الربح للمتاجر الإلكترونية"
@@ -1216,7 +1243,7 @@
         <!-- 7. شيت إدارة ميزانية الإعلانات وحساب العائد ROAS & Ad Spend Tracker (الإصدار الإضافي) -->
         <article class="product-card" data-cat="sheets">
           <div class="product-media-box">
-            <img
+            <img decoding="async" loading="lazy"
               class="product-image"
               src="images/roas-ad-spend-tracker-pro.jpg"
               alt="شيت إدارة ميزانية الإعلانات وحساب العائد ROAS & Ad Spend Tracker"
@@ -1259,7 +1286,7 @@
         <!-- حزمة التحرر من إدمان الهاتف -->
         <article class="product-card" data-cat="books">
           <div class="product-media-box landscape-card">
-            <img
+            <img decoding="async" loading="lazy"
               class="product-image"
               src="images/phone-detox.jpg"
               alt="حزمة التحرر من إدمان الهاتف"
@@ -1304,7 +1331,7 @@
         <!-- خدمة السيرة الذاتية والموقع الشخصي -->
         <article class="product-card" data-cat="services">
           <div class="product-media-box landscape-card">
-            <img
+            <img decoding="async" loading="lazy"
               class="product-image"
               src="images/cv-website-service.jpg"
               alt="خدمة تصميم سيرة ذاتية احترافية وموقع شخصي تفاعلي مع رمز QR"
@@ -1391,7 +1418,7 @@
         <!-- SMART-HOTSPOT-PRO1 -->
         <article class="product-card" data-cat="networks">
           <div class="product-media-box">
-            <img class="product-image" src="images/SMART-HOTSPOT-PRO1.png" alt="SMART-HOTSPOT-PRO1 نظام إدارة شبكات الإنترنت المحلية" loading="lazy" />
+            <img decoding="async" loading="lazy" class="product-image" src="images/SMART-HOTSPOT-PRO1.png" alt="SMART-HOTSPOT-PRO1 نظام إدارة شبكات الإنترنت المحلية" />
           </div>
           <div class="product-info">
             <span class="card-top-tag badge-new">نظام شبكات محلي 📡</span>
@@ -1418,7 +1445,7 @@
         <!-- SMART-HOTSPOT-PRO2 -->
         <article class="product-card" data-cat="networks">
           <div class="product-media-box">
-            <img class="product-image" src="images/SMART-HOTSPOT-PRO2.png" alt="SMART-HOTSPOT-PRO2 الجيل الثاني لإدارة شبكات الإنترنت والمحافظ الإلكترونية" loading="lazy" />
+            <img decoding="async" loading="lazy" class="product-image" src="images/SMART-HOTSPOT-PRO2.png" alt="SMART-HOTSPOT-PRO2 الجيل الثاني لإدارة شبكات الإنترنت والمحافظ الإلكترونية" />
           </div>
           <div class="product-info">
             <span class="card-top-tag badge-new">الجيل الثاني ✨</span>
@@ -1446,7 +1473,7 @@
         <!-- المدرس الذكي AL-MUALLIM AI -->
         <article class="product-card" data-cat="education">
           <div class="product-media-box">
-            <img class="product-image" src="images/al-muallim-ai.jpg" alt="المدرس الذكي AL-MUALLIM AI منصة تعليمية عربية" loading="lazy" />
+            <img decoding="async" loading="lazy" class="product-image" src="images/al-muallim-ai.jpg" alt="المدرس الذكي AL-MUALLIM AI منصة تعليمية عربية" />
           </div>
           <div class="product-info">
             <span class="card-top-tag badge-new">منصة تعليمية 🎓</span>
@@ -1479,7 +1506,7 @@
         <!-- منصة أثر ATHAR-AI2 -->
         <article class="product-card" data-cat="athar">
           <div class="product-media-box landscape-card">
-            <img class="product-image" src="images/athar-ai2.jpg" alt="منصة أثر ATHAR-AI2 لجدولة ونشر المحتوى" loading="lazy" />
+            <img decoding="async" loading="lazy" class="product-image" src="images/athar-ai2.jpg" alt="منصة أثر ATHAR-AI2 لجدولة ونشر المحتوى" />
           </div>
           <div class="product-info">
             <span class="card-top-tag badge-new">صدقة جارية رقمية 🌿</span>
@@ -1551,7 +1578,7 @@
 
       <div class="founder-box">
         <img
-          class="founder-image"
+          class="founder-image" loading="lazy" decoding="async"
           src="images/founder.jpg"
           alt="وضاح أحمد حسن الزليل مؤسس متجر اليماني"
         />
@@ -1690,7 +1717,13 @@
     document.getElementById("year").textContent = new Date().getFullYear();
   </script>
 
-    <script src="https://cdn.botpress.cloud/webchat/v3.7/inject.js"></script>
+    <script defer src="https://cdn.botpress.cloud/webchat/v3.7/inject.js"></script>
 <script src="https://files.bpcontent.cloud/2026/11/29/12/20261129125657-H8N1SIU1.js" defer></script>
+<script>
+  document.querySelectorAll('.product-image').forEach(function (img) {
+    function done() { img.parentElement.classList.add('loaded'); }
+    if (img.complete) done(); else { img.addEventListener('load', done); img.addEventListener('error', done); }
+  });
+</script>
 </body>
 </html>
