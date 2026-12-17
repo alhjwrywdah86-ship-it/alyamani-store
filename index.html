@@ -423,6 +423,16 @@
       object-position: center;
     }
 
+    /* عرض الصورة الأفقية كاملة دون اقتصاص */
+    .product-media-box.landscape-card {
+      aspect-ratio: auto;
+    }
+
+    .product-media-box.landscape-card .product-image {
+      height: auto;
+      object-fit: contain;
+    }
+
     .product-info {
       padding: 20px;
       display: flex;
