@@ -97,8 +97,16 @@
       --shadow-gold: 0 10px 28px rgba(214, 166, 56, 0.18);
     }
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
       font-family: 'Cairo', Tahoma, Arial, sans-serif;
       background: radial-gradient(circle at top center, #112747 0%, var(--bg-deep) 55%);
@@ -106,128 +114,751 @@
       line-height: 1.75;
       overflow-x: hidden;
     }
-    a { text-decoration: none; color: inherit; }
-    img { max-width: 100%; display: block; }
-    .container { width: 92%; max-width: 1180px; margin: auto; }
 
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .container {
+      width: 92%;
+      max-width: 1180px;
+      margin: auto;
+    }
+
+    /* رأس الموقع */
     header {
       background: rgba(6, 13, 24, 0.92);
       backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border-gold);
-      position: sticky; top: 0; z-index: 200;
+      position: sticky;
+      top: 0;
+      z-index: 200;
     }
-    .navbar { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; padding: 10px 0; }
-    .brand { display: flex; align-items: center; gap: 11px; }
-    .brand img { width: 52px; height: 52px; object-fit: contain; border-radius: 50%; border: 2px solid var(--gold); background: var(--bg-navy); padding: 2px; }
-    .brand-name { color: var(--gold-bright); font-size: 19px; font-weight: 800; line-height: 1.2; }
-    .brand-name small { display: block; color: #dce6f5; font-size: 11px; font-weight: 600; letter-spacing: 1.2px; }
-    nav { display: flex; gap: 16px; flex-wrap: wrap; align-items: center; }
-    nav a { color: #e2e8f0; font-size: 14px; font-weight: 600; padding: 5px 8px; border-radius: 8px; transition: 0.25s; }
-    nav a:hover { color: var(--gold-bright); background: rgba(214, 166, 56, 0.1); }
 
-    .hero { padding: 26px 0 38px; text-align: center; }
-    .hero-banner-wrap { border-radius: 18px; overflow: hidden; border: 1.5px solid var(--border-gold); box-shadow: var(--shadow-card); background: #071120; }
-    .hero-banner { width: 100%; height: auto; max-height: 500px; object-fit: contain; margin: auto; }
-    .hero-ribbon { display: inline-flex; align-items: center; gap: 8px; margin-top: 20px; background: var(--gold-soft); border: 1px solid var(--border-gold); color: var(--gold-bright); padding: 6px 18px; border-radius: 999px; font-size: 13px; font-weight: 700; }
-    .hero-text { margin: 14px auto 0; max-width: 780px; }
-    .hero-text h1 { color: var(--gold-bright); font-size: clamp(24px, 4vw, 36px); font-weight: 900; margin-bottom: 10px; line-height: 1.35; }
-    .hero-text p { color: var(--text-muted); font-size: 16px; }
-    .hero-btns { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; margin-top: 22px; }
+    .navbar {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      padding: 10px 0;
+    }
 
-    .main-button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: linear-gradient(135deg, var(--gold-bright), var(--gold) 65%, #b8821d); color: #09111d; font-weight: 800; font-size: 15px; padding: 12px 28px; border-radius: 999px; border: none; cursor: pointer; box-shadow: var(--shadow-gold); transition: transform 0.25s, box-shadow 0.25s; }
-    .main-button:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(247, 216, 124, 0.28); }
-    .secondary-button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; background: rgba(16, 34, 61, 0.85); color: var(--text-main); font-weight: 700; font-size: 14px; padding: 12px 24px; border-radius: 999px; border: 1px solid var(--border-gold); transition: 0.25s; }
-    .secondary-button:hover { border-color: var(--gold-bright); color: var(--gold-bright); }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+    }
 
-    .section { padding: 52px 0; }
-    .section-title { text-align: center; margin-bottom: 24px; }
-    .section-title h2 { color: var(--gold-bright); font-size: clamp(22px, 3vw, 30px); font-weight: 900; margin-bottom: 8px; }
-    .section-title p { color: var(--text-muted); font-size: 14.5px; }
-    .section-title::after { content: ""; display: block; width: 82px; height: 3.5px; background: linear-gradient(90deg, transparent, var(--gold), transparent); margin: 12px auto 0; border-radius: 99px; }
+    .brand img {
+      width: 52px;
+      height: 52px;
+      object-fit: contain;
+      border-radius: 50%;
+      border: 2px solid var(--gold);
+      background: var(--bg-navy);
+      padding: 2px;
+    }
 
-    .filter-tabs { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin-bottom: 30px; }
-    .filter-btn { background: var(--bg-card); color: var(--text-main); border: 1px solid var(--border-gold); padding: 9px 18px; border-radius: 999px; font-family: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; transition: 0.25s; }
-    .filter-btn.active, .filter-btn:hover { background: linear-gradient(135deg, var(--gold-bright), var(--gold)); color: #09111d; border-color: var(--gold-bright); }
+    .brand-name {
+      color: var(--gold-bright);
+      font-size: 19px;
+      font-weight: 800;
+      line-height: 1.2;
+    }
 
-    .products { display: grid; grid-template-columns: repeat(2, 1fr); gap: 26px; align-items: start; }
-    .product-card { background: linear-gradient(180deg, var(--bg-card) 0%, var(--bg-card-2) 100%); border: 1px solid var(--border-gold); border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-card); transition: transform 0.28s, border-color 0.28s, box-shadow 0.28s; display: flex; flex-direction: column; }
-    .product-card:hover { transform: translateY(-5px); border-color: var(--gold-bright); box-shadow: 0 16px 36px rgba(0, 0, 0, 0.5), var(--shadow-gold); }
+    .brand-name small {
+      display: block;
+      color: #dce6f5;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 1.2px;
+    }
 
-    .product-media-box { width: 100%; aspect-ratio: 1 / 1; background: #060e1b; border-bottom: 1px solid rgba(214, 166, 56, 0.28); display: flex; align-items: center; justify-content: center; overflow: hidden; }
-    .product-image { width: 100%; height: 100%; object-fit: contain; object-position: center; }
-    .product-media-box.landscape-card { aspect-ratio: auto; background: #081224; }
-    .product-media-box.landscape-card .product-image { height: auto; object-fit: contain; }
-    .product-media-box.portrait-card { aspect-ratio: auto; background: #060e1b; }
-    .product-media-box.portrait-card .product-image { width: 100%; height: auto; object-fit: contain; }
+    nav {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
 
-    .product-info { padding: 20px; display: flex; flex-direction: column; flex-grow: 1; }
-    .card-top-tag { display: inline-block; align-self: flex-start; padding: 3px 11px; border-radius: 999px; font-size: 11.5px; font-weight: 800; margin-bottom: 10px; }
-    .badge-new { background: linear-gradient(135deg, var(--gold-bright), var(--gold)); color: #09111d; }
-    .badge-updated { background: #143666; color: #f8fafc; border: 1px solid rgba(247, 216, 124, 0.55); }
-    .badge-bundle { background: #4c1d95; color: #f5f3ff; border: 1px solid rgba(196, 181, 253, 0.45); }
+    nav a {
+      color: #e2e8f0;
+      font-size: 14px;
+      font-weight: 600;
+      padding: 5px 8px;
+      border-radius: 8px;
+      transition: 0.25s;
+    }
 
-    .product-info h3 { color: var(--gold-bright); font-size: 18px; font-weight: 800; margin-bottom: 10px; line-height: 1.55; }
-    .product-info p { color: var(--text-muted); font-size: 14px; margin-bottom: 12px; }
-    .product-bottom { margin-top: auto; padding-top: 8px; }
-    .price-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 10px 0 14px; flex-wrap: wrap; }
-    .product-price { color: var(--gold-bright); font-size: 23px; font-weight: 800; }
-    .product-price small { color: var(--text-muted); font-size: 12px; font-weight: 600; }
-    .preview-link-btn { background: transparent; color: var(--accent-blue); border: 1px solid rgba(56, 189, 248, 0.45); padding: 5px 12px; border-radius: 12px; font-family: inherit; font-size: 12px; font-weight: 700; cursor: pointer; transition: 0.2s; }
-    .preview-link-btn:hover { background: rgba(56, 189, 248, 0.14); color: #bae6fd; }
+    nav a:hover {
+      color: var(--gold-bright);
+      background: rgba(214, 166, 56, 0.1);
+    }
 
-    .service-packages { display: grid; gap: 10px; margin: 12px 0 14px; }
-    .service-package { border: 1px solid rgba(214, 166, 56, 0.32); border-radius: var(--radius-md); padding: 11px 13px; background: rgba(6, 13, 24, 0.65); }
-    .service-package-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 4px; }
-    .service-package strong { color: var(--gold-bright); font-size: 14px; }
-    .service-package span { color: #ffffff; font-weight: 800; font-size: 15px; background: rgba(214, 166, 56, 0.18); padding: 2px 9px; border-radius: 6px; }
-    .service-package p { margin: 0; font-size: 12.5px; color: var(--text-muted); }
-    .service-order-buttons { display: grid; gap: 8px; }
-    .order-button { display: flex; align-items: center; justify-content: center; gap: 7px; text-align: center; background: linear-gradient(135deg, var(--gold-bright), var(--gold)); color: #09111d; padding: 11px 14px; border-radius: 14px; font-weight: 800; font-size: 14px; box-shadow: 0 6px 16px rgba(214,166,56,.28); transition: transform 0.2s, filter 0.2s; }
-    .order-button:hover { transform: translateY(-2px); filter: brightness(1.06); }
+    /* الواجهة الرئيسية */
+    .hero {
+      padding: 26px 0 38px;
+      text-align: center;
+    }
 
-    .features { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
-    .feature { background: var(--bg-card); border: 1px solid var(--border-gold); border-radius: var(--radius-lg); padding: 24px 14px; text-align: center; transition: transform 0.25s; }
-    .feature:hover { transform: translateY(-4px); }
-    .feature .icon { font-size: 32px; margin-bottom: 8px; }
-    .feature h3 { color: var(--gold-bright); font-size: 15.5px; font-weight: 800; }
-    .feature p { color: var(--text-muted); font-size: 13px; margin-top: 5px; }
+    .hero-banner-wrap {
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1.5px solid var(--border-gold);
+      box-shadow: var(--shadow-card);
+      background: #071120;
+    }
 
-    .founder-box { background: linear-gradient(135deg, var(--bg-card), #0b182d); border: 1px solid var(--border-gold); border-radius: var(--radius-lg); padding: 28px; display: flex; align-items: center; gap: 26px; max-width: 900px; margin: auto; box-shadow: var(--shadow-card); }
-    .founder-image { width: 175px; height: 175px; object-fit: cover; border-radius: 16px; border: 3px solid var(--gold); flex-shrink: 0; }
-    .founder-info h3 { color: var(--gold-bright); font-size: 22px; font-weight: 900; margin-bottom: 4px; }
-    .founder-info .role { color: var(--gold); font-size: 13.5px; font-weight: 700; margin-bottom: 10px; }
-    .founder-info p { color: var(--text-muted); font-size: 14.5px; }
+    .hero-banner {
+      width: 100%;
+      height: auto;
+      max-height: 500px;
+      object-fit: contain;
+      margin: auto;
+    }
 
-    .contact-box { background: linear-gradient(135deg, #122746, #091424); border: 1.5px solid var(--gold); border-radius: var(--radius-lg); padding: 36px 22px; text-align: center; box-shadow: var(--shadow-card); }
-    .contact-box h2 { color: var(--gold-bright); font-size: 25px; font-weight: 900; margin-bottom: 10px; }
-    .contact-box p { color: var(--text-muted); max-width: 620px; margin: auto; }
+    .hero-ribbon {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 20px;
+      background: var(--gold-soft);
+      border: 1px solid var(--border-gold);
+      color: var(--gold-bright);
+      padding: 6px 18px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+    }
 
-    footer { background: #040912; border-top: 1px solid var(--border-gold); text-align: center; padding: 26px 14px; margin-top: 40px; }
-    footer p { color: var(--text-muted); font-size: 13px; margin-bottom: 4px; }
-    footer strong { color: var(--gold-bright); font-size: 15px; }
+    .hero-text {
+      margin: 14px auto 0;
+      max-width: 780px;
+    }
 
-    .whatsapp-float { position: fixed; bottom: 20px; left: 18px; width: 56px; height: 56px; background: #22c55e; color: #ffffff; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 26px; z-index: 250; box-shadow: 0 8px 22px rgba(34, 197, 94, 0.38); transition: transform 0.25s; }
-    .whatsapp-float:hover { transform: scale(1.08); }
+    .hero-text h1 {
+      color: var(--gold-bright);
+      font-size: clamp(24px, 4vw, 36px);
+      font-weight: 900;
+      margin-bottom: 10px;
+      line-height: 1.35;
+    }
 
-    .modal-backdrop { display: none; position: fixed; inset: 0; background: rgba(3, 8, 16, 0.85); backdrop-filter: blur(6px); z-index: 400; align-items: center; justify-content: center; padding: 16px; }
-    .modal-backdrop.open { display: flex; }
-    .modal-card { background: var(--bg-card); border: 1.5px solid var(--gold); border-radius: var(--radius-lg); max-width: 620px; width: 100%; max-height: 90vh; overflow-y: auto; padding: 22px; position: relative; box-shadow: 0 20px 50px rgba(0, 0, 0, 0.65); }
-    .modal-close { position: sticky; top: 0; float: left; background: #1e3557; color: #ffffff; border: none; width: 34px; height: 34px; border-radius: 50%; font-size: 18px; cursor: pointer; font-weight: bold; }
-    .modal-card img { width: 100%; aspect-ratio: 16 / 10; max-height: 380px; object-fit: contain; background: #060e1b; border-radius: 12px; margin: 10px auto 14px; border: 1px solid var(--border-gold); }
-    .modal-card h3 { color: var(--gold-bright); font-size: 19px; margin-bottom: 8px; }
-    .modal-card p { color: var(--text-muted); font-size: 14px; margin-bottom: 16px; }
+    .hero-text p {
+      color: var(--text-muted);
+      font-size: 16px;
+    }
 
-    @media (max-width: 820px) { .features { grid-template-columns: repeat(2, 1fr); } }
+    .hero-btns {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 22px;
+    }
+
+    .main-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: linear-gradient(135deg, var(--gold-bright), var(--gold) 65%, #b8821d);
+      color: #09111d;
+      font-weight: 800;
+      font-size: 15px;
+      padding: 12px 28px;
+      border-radius: 999px;
+      border: none;
+      cursor: pointer;
+      box-shadow: var(--shadow-gold);
+      transition: transform 0.25s, box-shadow 0.25s;
+    }
+
+    .main-button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(247, 216, 124, 0.28);
+    }
+
+    .secondary-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: rgba(16, 34, 61, 0.85);
+      color: var(--text-main);
+      font-weight: 700;
+      font-size: 14px;
+      padding: 12px 24px;
+      border-radius: 999px;
+      border: 1px solid var(--border-gold);
+      transition: 0.25s;
+    }
+
+    .secondary-button:hover {
+      border-color: var(--gold-bright);
+      color: var(--gold-bright);
+    }
+
+    /* العناوين */
+    .section {
+      padding: 52px 0;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+
+    .section-title h2 {
+      color: var(--gold-bright);
+      font-size: clamp(22px, 3vw, 30px);
+      font-weight: 900;
+      margin-bottom: 8px;
+    }
+
+    .section-title p {
+      color: var(--text-muted);
+      font-size: 14.5px;
+    }
+
+    .section-title::after {
+      content: "";
+      display: block;
+      width: 82px;
+      height: 3.5px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      margin: 12px auto 0;
+      border-radius: 99px;
+    }
+
+    /* شريط الفلترة */
+    .filter-tabs {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 30px;
+    }
+
+    .filter-btn {
+      background: var(--bg-card);
+      color: var(--text-main);
+      border: 1px solid var(--border-gold);
+      padding: 9px 18px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: 0.25s;
+    }
+
+    .filter-btn.active,
+    .filter-btn:hover {
+      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+      color: #09111d;
+      border-color: var(--gold-bright);
+    }
+
+    /* شبكة المنتجات */
+    .products {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 26px;
+      align-items: start;
+    }
+
+    .product-card {
+      background: linear-gradient(180deg, var(--bg-card) 0%, var(--bg-card-2) 100%);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-card);
+      transition: transform 0.28s, border-color 0.28s, box-shadow 0.28s;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--gold-bright);
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.5), var(--shadow-gold);
+    }
+
+    /* الإطار الافتراضي للصور المناسبة حالياً */
+    .product-media-box {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      background: #060e1b;
+      border-bottom: 1px solid rgba(214, 166, 56, 0.28);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .product-image {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      object-position: center;
+    }
+
+    /* ضبط خاص للبطاقات الـ5 الأفقية لضمان ملاءمة الإطار دون فراغات أو تصغير زائد */
+    .product-media-box.landscape-card {
+      aspect-ratio: 16 / 10;
+      background: #081224;
+    }
+
+    .product-media-box.landscape-card .product-image {
+      object-fit: cover;
+      object-position: center;
+    }
+
+    /* عرض الصورة الأفقية كاملة دون اقتصاص */
+    .product-media-box.landscape-card {
+      aspect-ratio: auto;
+    }
+
+    .product-media-box.landscape-card .product-image {
+      height: auto;
+      object-fit: contain;
+    }
+
+    /* ضبط البطاقات الطولية (4:5) لتطابق الإطار بالكامل بدون أشرطة جانبية */
+    .product-media-box.portrait-card {
+      aspect-ratio: auto;
+      background: #060e1b;
+    }
+
+    .product-media-box.portrait-card .product-image {
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+    }
+
+    .product-info {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .card-top-tag {
+      display: inline-block;
+      align-self: flex-start;
+      padding: 3px 11px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .badge-new {
+      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+      color: #09111d;
+    }
+
+    .badge-updated {
+      background: #143666;
+      color: #f8fafc;
+      border: 1px solid rgba(247, 216, 124, 0.55);
+    }
+
+    .badge-bundle {
+      background: #4c1d95;
+      color: #f5f3ff;
+      border: 1px solid rgba(196, 181, 253, 0.45);
+    }
+
+    .product-info h3 {
+      color: var(--gold-bright);
+      font-size: 18px;
+      font-weight: 800;
+      margin-bottom: 10px;
+      line-height: 1.45;
+    }
+
+    .product-info p {
+      color: var(--text-muted);
+      font-size: 14px;
+      margin-bottom: 12px;
+    }
+
+    .product-bottom {
+      margin-top: auto;
+      padding-top: 8px;
+    }
+
+    .price-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin: 10px 0 14px;
+      flex-wrap: wrap;
+    }
+
+    .product-price {
+      color: var(--gold-bright);
+      font-size: 23px;
+      font-weight: 900;
+    }
+
+    .product-price small {
+      color: var(--text-muted);
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .preview-link-btn {
+      background: transparent;
+      color: var(--accent-blue);
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      padding: 5px 12px;
+      border-radius: 8px;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .preview-link-btn:hover {
+      background: rgba(56, 189, 248, 0.14);
+      color: #bae6fd;
+    }
+
+    /* باقات الخدمات والمنتجات متعددة الباقات */
+    .service-packages {
+      display: grid;
+      gap: 10px;
+      margin: 12px 0 14px;
+    }
+
+    .service-package {
+      border: 1px solid rgba(214, 166, 56, 0.32);
+      border-radius: var(--radius-md);
+      padding: 11px 13px;
+      background: rgba(6, 13, 24, 0.65);
+    }
+
+    .service-package-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+
+    .service-package strong {
+      color: var(--gold-bright);
+      font-size: 14px;
+    }
+
+    .service-package span {
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 15px;
+      background: rgba(214, 166, 56, 0.18);
+      padding: 2px 9px;
+      border-radius: 6px;
+    }
+
+    .service-package p {
+      margin: 0;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    .service-order-buttons {
+      display: grid;
+      gap: 8px;
+    }
+
+    .order-button {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      text-align: center;
+      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+      color: #09111d;
+      padding: 11px 14px;
+      border-radius: 10px;
+      font-weight: 800;
+      font-size: 14px;
+      transition: transform 0.2s, filter 0.2s;
+    }
+
+    .order-button:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.06);
+    }
+
+    /* مميزات المتجر */
+    .features {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    .feature {
+      background: var(--bg-card);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-lg);
+      padding: 24px 14px;
+      text-align: center;
+      transition: transform 0.25s;
+    }
+
+    .feature:hover {
+      transform: translateY(-4px);
+    }
+
+    .feature .icon {
+      font-size: 32px;
+      margin-bottom: 8px;
+    }
+
+    .feature h3 {
+      color: var(--gold-bright);
+      font-size: 15.5px;
+      font-weight: 800;
+    }
+
+    .feature p {
+      color: var(--text-muted);
+      font-size: 13px;
+      margin-top: 5px;
+    }
+
+    /* قسم المؤسس */
+    .founder-box {
+      background: linear-gradient(135deg, var(--bg-card), #0b182d);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      display: flex;
+      align-items: center;
+      gap: 26px;
+      max-width: 900px;
+      margin: auto;
+      box-shadow: var(--shadow-card);
+    }
+
+    .founder-image {
+      width: 175px;
+      height: 175px;
+      object-fit: cover;
+      border-radius: 16px;
+      border: 3px solid var(--gold);
+      flex-shrink: 0;
+    }
+
+    .founder-info h3 {
+      color: var(--gold-bright);
+      font-size: 22px;
+      font-weight: 900;
+      margin-bottom: 4px;
+    }
+
+    .founder-info .role {
+      color: var(--gold);
+      font-size: 13.5px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .founder-info p {
+      color: var(--text-muted);
+      font-size: 14.5px;
+    }
+
+    /* التواصل */
+    .contact-box {
+      background: linear-gradient(135deg, #122746, #091424);
+      border: 1.5px solid var(--gold);
+      border-radius: var(--radius-lg);
+      padding: 36px 22px;
+      text-align: center;
+      box-shadow: var(--shadow-card);
+    }
+
+    .contact-box h2 {
+      color: var(--gold-bright);
+      font-size: 25px;
+      font-weight: 900;
+      margin-bottom: 10px;
+    }
+
+    .contact-box p {
+      color: var(--text-muted);
+      max-width: 620px;
+      margin: auto;
+    }
+
+    /* التذييل */
+    footer {
+      background: #040912;
+      border-top: 1px solid var(--border-gold);
+      text-align: center;
+      padding: 26px 14px;
+      margin-top: 40px;
+    }
+
+    footer p {
+      color: var(--text-muted);
+      font-size: 13px;
+      margin-bottom: 4px;
+    }
+
+    footer strong {
+      color: var(--gold-bright);
+      font-size: 15px;
+    }
+
+    /* زر واتساب العائم */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 20px;
+      left: 18px;
+      width: 56px;
+      height: 56px;
+      background: #22c55e;
+      color: #ffffff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 26px;
+      z-index: 250;
+      box-shadow: 0 8px 22px rgba(34, 197, 94, 0.38);
+      transition: transform 0.25s;
+    }
+
+    .whatsapp-float:hover {
+      transform: scale(1.08);
+    }
+
+    /* نافذة المعاينة السريعة Modal */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(3, 8, 16, 0.85);
+      backdrop-filter: blur(6px);
+      z-index: 400;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-card {
+      background: var(--bg-card);
+      border: 1.5px solid var(--gold);
+      border-radius: var(--radius-lg);
+      max-width: 620px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 22px;
+      position: relative;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.65);
+    }
+
+    .modal-close {
+      position: sticky;
+      top: 0;
+      float: left;
+      background: #1e3557;
+      color: #ffffff;
+      border: none;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      font-size: 18px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .modal-card img {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      max-height: 380px;
+      object-fit: contain;
+      background: #060e1b;
+      border-radius: 12px;
+      margin: 10px auto 14px;
+      border: 1px solid var(--border-gold);
+    }
+
+    .modal-card h3 {
+      color: var(--gold-bright);
+      font-size: 19px;
+      margin-bottom: 8px;
+    }
+
+    .modal-card p {
+      color: var(--text-muted);
+      font-size: 14px;
+      margin-bottom: 16px;
+    }
+
+    /* التجاوب مع الجوال */
+    @media (max-width: 820px) {
+      .features {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
     @media (max-width: 720px) {
-      .navbar { justify-content: center; }
-      nav { justify-content: center; gap: 10px; }
-      nav a { font-size: 13px; }
-      .products { grid-template-columns: 1fr; }
-      .founder-box { flex-direction: column; text-align: center; padding: 22px 16px; }
-      .founder-image { width: 155px; height: 155px; }
-      .section { padding: 42px 0; }
+      .navbar {
+        justify-content: center;
+      }
+
+      nav {
+        justify-content: center;
+        gap: 10px;
+      }
+
+      nav a {
+        font-size: 13px;
+      }
+
+      .products {
+        grid-template-columns: 1fr;
+      }
+
+      .founder-box {
+        flex-direction: column;
+        text-align: center;
+        padding: 22px 16px;
+      }
+
+      .founder-image {
+        width: 155px;
+        height: 155px;
+      }
+
+      .section {
+        padding: 42px 0;
+      }
     }
 
+    /* ===== تحسينات الواجهة ===== */
     section[id] { scroll-margin-top: 110px; }
     header .navbar { padding-top: 6px; padding-bottom: 6px; gap: 6px; }
     .brand img { width: 40px; height: 40px; }
@@ -243,6 +874,11 @@
     }
     .product-card { border-radius: 20px; box-shadow: 0 8px 24px rgba(0,0,0,.35); }
     .product-card:active { transform: scale(.99); }
+    .product-info h3 { line-height: 1.55; }
+    .product-price { color: var(--gold-bright); font-weight: 800; }
+    .order-button { border-radius: 14px; box-shadow: 0 6px 16px rgba(214,166,56,.28); }
+    .preview-link-btn { border-radius: 12px; }
+    /* وميض خفيف مكان الصورة أثناء التحميل */
     .product-media-box { background: linear-gradient(100deg, #0a1526 30%, #172a48 50%, #0a1526 70%); background-size: 300% 100%; animation: shimmer 1.6s linear infinite; }
     .product-media-box.loaded { animation: none; background: #060e1b; }
     .product-media-box.landscape-card:not(.loaded) { min-height: 210px; }
@@ -253,12 +889,17 @@
 
 <body>
 
+  <!-- رأس الموقع -->
   <header>
     <div class="container navbar">
       <a href="#home" class="brand">
         <img src="images/logo.png" alt="شعار متجر اليماني" />
-        <div class="brand-name">اليماني 🇾🇪<small>ALYAMANI STORE</small></div>
+        <div class="brand-name">
+          اليماني 🇾🇪
+          <small>ALYAMANI STORE</small>
+        </div>
       </a>
+
       <nav>
         <a href="#home">الرئيسية</a>
         <a href="#products">المنتجات</a>
@@ -269,34 +910,55 @@
     </div>
   </header>
 
+  <!-- الواجهة الرئيسية -->
   <section class="hero" id="home">
     <div class="container">
       <div class="hero-banner-wrap">
-        <img class="hero-banner" fetchpriority="high" decoding="async" src="images/hero-banner.jpg" alt="الواجهة الرئيسية لمتجر اليماني" />
+        <img
+          class="hero-banner" fetchpriority="high" decoding="async"
+          src="images/hero-banner.jpg"
+          alt="الواجهة الرئيسية لمتجر اليماني"
+        />
       </div>
+
       <div class="hero-ribbon">⚡ قوالب Google Sheets مؤتمتة • بدون اشتراكات شهرية</div>
+
       <div class="hero-text">
         <h1>مرحبًا بك في متجر اليماني 🇾🇪</h1>
-        <p>حلول رقمية ذكية تساعدك على تطوير أعمالك، وتنظيم وقتك، وتحقيق نتائج أفضل.</p>
+        <p>
+          حلول رقمية ذكية تساعدك على تطوير أعمالك،
+          وتنظيم وقتك، وتحقيق نتائج أفضل.
+        </p>
+
         <div class="hero-btns">
           <a href="#products" class="main-button">🛍️ اكتشف منتجاتنا الآن</a>
-          <a href="https://wa.me/967739981457" target="_blank" rel="noopener" class="secondary-button">💬 تواصل مباشر عبر واتساب</a>
+          <a
+            href="https://wa.me/967739981457"
+            target="_blank"
+            rel="noopener"
+            class="secondary-button"
+          >
+            💬 تواصل مباشر عبر واتساب
+          </a>
         </div>
       </div>
     </div>
   </section>
 
+  <!-- المنتجات -->
   <section class="section" id="products">
     <div class="container">
+
       <div class="section-title">
         <h2>منتجاتنا الرقمية وقوالب الأعمال</h2>
         <p>قوالب أعمال رقمية، كتب وحزم، خدمات احترافية، وأنظمة لإدارة الشبكات المحلية.</p>
       </div>
 
+      <!-- أزرار الفلترة -->
       <div class="filter-tabs">
-        <button class="filter-btn active" onclick="filterItems('all', this)">الكل (15)</button>
+        <button class="filter-btn active" onclick="filterItems('all', this)">الكل (13)</button>
         <button class="filter-btn" onclick="filterItems('sheets', this)">📊 قوالب Google Sheets (7)</button>
-        <button class="filter-btn" onclick="filterItems('education', this)">🎓 المنصات التعليمية (3)</button>
+        <button class="filter-btn" onclick="filterItems('education', this)">🎓 المنصات التعليمية (1)</button>
         <button class="filter-btn" onclick="filterItems('athar', this)">🌿 منصة أثر (1)</button>
         <button class="filter-btn" onclick="filterItems('books', this)">📚 الكتب والحزم</button>
         <button class="filter-btn" onclick="filterItems('services', this)">💼 الخدمات</button>
@@ -305,207 +967,471 @@
 
       <div class="products">
 
-        <!-- 1 -->
+        <!-- 1. نظام المحاسب الآلي والمخزون (Automated Accountant & Inventory) -->
         <article class="product-card" data-cat="sheets">
           <div class="product-media-box">
-            <img decoding="async" loading="eager" class="product-image" src="images/automated-accountant.jpg" alt="نظام المحاسب الآلي والمخزون Automated Accountant & Inventory" />
+            <img decoding="async" loading="eager"
+              class="product-image"
+              src="images/automated-accountant.jpg"
+              alt="نظام المحاسب الآلي والمخزون Automated Accountant & Inventory"
+            />
           </div>
           <div class="product-info">
             <span class="card-top-tag badge-new">مؤتمت بالكود 🤖</span>
             <h3>1- نظام المحاسب الآلي والمخزون (Automated Accountant & Inventory)</h3>
-            <p>نظام محاسبي ومخزني مؤتمت عبر Google Apps Script يخصم الكميات تلقائياً، يرسل تنبيهات نفاد المخزون، يرحل التقارير الشهرية، ويدعم التبديل بين (ر.س / $).</p>
+            <p>
+              نظام محاسبي ومخزني مؤتمت عبر Google Apps Script يخصم الكميات تلقائياً،
+              يرسل تنبيهات نفاد المخزون، يرحل التقارير الشهرية، ويدعم التبديل بين (ر.س / $).
+            </p>
             <div class="product-bottom">
               <div class="price-row">
                 <div class="product-price">$29 <small>نسخة كاملة مع الأتمتة</small></div>
-                <button type="button" class="preview-link-btn" onclick="openPreview('1- نظام المحاسب الآلي والمخزون (Automated Accountant & Inventory)', 'images/automated-accountant.jpg', 'نظام متكامل يعمل داخل Google Sheets مع كود Apps Script لخصم المخزون تلقائياً، إرسال تنبيهات انخفاض الكمية، ترحيل الإغلاق الشهري، ولوحة قيادة تدعم الريال السعودي والدولار.', '$29')">🔍 معاينة البطاقة</button>
+                <button
+                  type="button"
+                  class="preview-link-btn"
+                  onclick="openPreview(
+                    '1- نظام المحاسب الآلي والمخزون (Automated Accountant & Inventory)',
+                    'images/automated-accountant.jpg',
+                    'نظام متكامل يعمل داخل Google Sheets مع كود Apps Script لخصم المخزون تلقائياً، إرسال تنبيهات انخفاض الكمية، ترحيل الإغلاق الشهري، ولوحة قيادة تدعم الريال السعودي والدولار.',
+                    '$29'
+                  )"
+                >
+                  🔍 معاينة البطاقة
+                </button>
               </div>
-              <a href="#" class="order-button" onclick="orderProduct('1- نظام المحاسب الآلي والمخزون (Automated Accountant & Inventory)', '$29'); return false;">اطلب المنتج عبر واتساب</a>
+              <a
+                href="#"
+                class="order-button"
+                onclick="orderProduct('1- نظام المحاسب الآلي والمخزون (Automated Accountant & Inventory)', '$29'); return false;"
+              >
+                اطلب المنتج عبر واتساب
+              </a>
             </div>
           </div>
         </article>
 
-        <!-- 2 -->
+        <!-- 2. متتبع التجارة الإلكترونية الذكي الاحترافي – القالب الرئيسي -->
         <article class="product-card" data-cat="sheets">
           <div class="product-media-box">
-            <img decoding="async" loading="lazy" class="product-image" src="images/ecommerce-tracker-pro.jpg" alt="متتبع التجارة الإلكترونية الذكي الاحترافي SMART E-COMMERCE TRACKER PRO" />
+            <img decoding="async" loading="lazy"
+              class="product-image"
+              src="images/ecommerce-tracker-pro.jpg"
+              alt="متتبع التجارة الإلكترونية الذكي الاحترافي SMART E-COMMERCE TRACKER PRO"
+            />
           </div>
           <div class="product-info">
             <span class="card-top-tag badge-new">قالب رئيسي ⭐</span>
             <h3>2- متتبع التجارة الإلكترونية الذكي الاحترافي – القالب الرئيسي (SMART E-COMMERCE TRACKER PRO)</h3>
-            <p>نموذج شامل لإدارة المتاجر الإلكترونية: تتبع الطلبات، الفواتير، طرق الدفع، المخزون الحالي، مصروفات الطلب، وصافي الربح مع لوحة تحكم وإعدادات مرنة.</p>
+            <p>
+              نموذج شامل لإدارة المتاجر الإلكترونية: تتبع الطلبات، الفواتير، طرق الدفع،
+              المخزون الحالي، مصروفات الطلب، وصافي الربح مع لوحة تحكم وإعدادات مرنة.
+            </p>
             <div class="product-bottom">
               <div class="price-row">
                 <div class="product-price">$29 <small>القالب الرئيسي المتكامل</small></div>
-                <button type="button" class="preview-link-btn" onclick="openPreview('2- متتبع التجارة الإلكترونية الذكي الاحترافي – القالب الرئيسي (SMART E-COMMERCE TRACKER PRO)', 'images/ecommerce-tracker-pro.jpg', 'قالب متكامل يضم صفحة الإعدادات، المنتجات، سجل المبيعات والفواتير، طرق الدفع المتنوعة، المخزون، وصافي الربح مع لوحة تحكم تنفيذية.', '$29')">🔍 معاينة البطاقة</button>
+                <button
+                  type="button"
+                  class="preview-link-btn"
+                  onclick="openPreview(
+                    '2- متتبع التجارة الإلكترونية الذكي الاحترافي – القالب الرئيسي (SMART E-COMMERCE TRACKER PRO)',
+                    'images/ecommerce-tracker-pro.jpg',
+                    'قالب متكامل يضم صفحة الإعدادات، المنتجات، سجل المبيعات والفواتير، طرق الدفع المتنوعة، المخزون، وصافي الربح مع لوحة تحكم تنفيذية.',
+                    '$29'
+                  )"
+                >
+                  🔍 معاينة البطاقة
+                </button>
               </div>
-              <a href="#" class="order-button" onclick="orderProduct('2- متتبع التجارة الإلكترونية الذكي الاحترافي – القالب الرئيسي SMART E-COMMERCE TRACKER PRO', '$29'); return false;">اطلب المنتج عبر واتساب</a>
+              <a
+                href="#"
+                class="order-button"
+                onclick="orderProduct('2- متتبع التجارة الإلكترونية الذكي الاحترافي – القالب الرئيسي SMART E-COMMERCE TRACKER PRO', '$29'); return false;"
+              >
+                اطلب المنتج عبر واتساب
+              </a>
             </div>
           </div>
         </article>
 
-        <!-- 3 -->
+        <!-- 3. قالب إدارة ميزانية الإعلانات وحساب العائد ROAS & Ad Spend Tracker -->
         <article class="product-card" data-cat="sheets">
           <div class="product-media-box">
-            <img decoding="async" loading="lazy" class="product-image" src="images/roas-ad-spend-template.jpg" alt="قالب إدارة ميزانية الإعلانات وحساب العائد ROAS & Ad Spend Tracker" />
+            <img decoding="async" loading="lazy"
+              class="product-image"
+              src="images/roas-ad-spend-template.jpg"
+              alt="قالب إدارة ميزانية الإعلانات وحساب العائد ROAS & Ad Spend Tracker"
+            />
           </div>
           <div class="product-info">
             <span class="card-top-tag badge-updated">مُحدّث 🔄</span>
             <h3>3- قالب إدارة ميزانية الإعلانات وحساب العائد (ROAS & Ad Spend Tracker)</h3>
-            <p>قالب مطور لمتابعة الإنفاق الإعلاني عبر المنصات وتحليل نتائج الحملات واحتساب العائد على الإنفاق الإعلاني ROAS بدقة لدعم قراراتك التسويقية.</p>
+            <p>
+              قالب مطور لمتابعة الإنفاق الإعلاني عبر المنصات وتحليل نتائج الحملات
+              واحتساب العائد على الإنفاق الإعلاني ROAS بدقة لدعم قراراتك التسويقية.
+            </p>
             <div class="product-bottom">
               <div class="price-row">
                 <div class="product-price">$25 <small>نسخة محدثة</small></div>
-                <button type="button" class="preview-link-btn" onclick="openPreview('3- قالب إدارة ميزانية الإعلانات وحساب العائد (ROAS & Ad Spend Tracker)', 'images/roas-ad-spend-template.jpg', 'قالب عملي لحساب العائد على الإنفاق الإعلاني ROAS، مقارنة أداء الحملات والمنصات، ومراقبة الميزانيات وتكلفة الاستحواذ.', '$25')">🔍 معاينة البطاقة</button>
+                <button
+                  type="button"
+                  class="preview-link-btn"
+                  onclick="openPreview(
+                    '3- قالب إدارة ميزانية الإعلانات وحساب العائد (ROAS & Ad Spend Tracker)',
+                    'images/roas-ad-spend-template.jpg',
+                    'قالب عملي لحساب العائد على الإنفاق الإعلاني ROAS، مقارنة أداء الحملات والمنصات، ومراقبة الميزانيات وتكلفة الاستحواذ.',
+                    '$25'
+                  )"
+                >
+                  🔍 معاينة البطاقة
+                </button>
               </div>
-              <a href="#" class="order-button" onclick="orderProduct('3- قالب إدارة ميزانية الإعلانات وحساب العائد ROAS & Ad Spend Tracker', '$25'); return false;">اطلب المنتج عبر واتساب</a>
+              <a
+                href="#"
+                class="order-button"
+                onclick="orderProduct('3- قالب إدارة ميزانية الإعلانات وحساب العائد ROAS & Ad Spend Tracker', '$25'); return false;"
+              >
+                اطلب المنتج عبر واتساب
+              </a>
             </div>
           </div>
         </article>
 
-        <!-- 4 -->
+        <!-- 4. شيت متابعة العملاء والمبيعات بالعمولة -->
         <article class="product-card" data-cat="sheets">
           <div class="product-media-box landscape-card">
-            <img decoding="async" loading="lazy" class="product-image" src="images/sales-crm.jpg" alt="شيت متابعة العملاء والمبيعات بالعمولة" />
+            <img decoding="async" loading="lazy"
+              class="product-image"
+              src="images/sales-crm.jpg"
+              alt="شيت متابعة العملاء والمبيعات بالعمولة"
+            />
           </div>
           <div class="product-info">
             <span class="card-top-tag badge-updated">مُحدّث 🔄</span>
             <h3>4- شيت متابعة العملاء والمبيعات بالعمولة</h3>
-            <p>نظام عملي محدث لتنظيم بيانات العملاء ومتابعة المبيعات والطلبات والعمولات، ومراقبة أداء فريق المبيعات والمسوقين بطريقة واضحة ودقيقة.</p>
+            <p>
+              نظام عملي محدث لتنظيم بيانات العملاء ومتابعة المبيعات والطلبات والعمولات،
+              ومراقبة أداء فريق المبيعات والمسوقين بطريقة واضحة ودقيقة.
+            </p>
             <div class="product-bottom">
               <div class="price-row">
                 <div class="product-price">$25 <small>نسخة محدثة</small></div>
-                <button type="button" class="preview-link-btn" onclick="openPreview('4- شيت متابعة العملاء والمبيعات بالعمولة', 'images/sales-crm.jpg', 'نظام متابعة العملاء والصفقات وحساب عمولات مندوبي المبيعات والمسوقين تلقائياً مع تقارير أداء واضحة.', '$25')">🔍 معاينة البطاقة</button>
+                <button
+                  type="button"
+                  class="preview-link-btn"
+                  onclick="openPreview(
+                    '4- شيت متابعة العملاء والمبيعات بالعمولة',
+                    'images/sales-crm.jpg',
+                    'نظام متابعة العملاء والصفقات وحساب عمولات مندوبي المبيعات والمسوقين تلقائياً مع تقارير أداء واضحة.',
+                    '$25'
+                  )"
+                >
+                  🔍 معاينة البطاقة
+                </button>
               </div>
-              <a href="#" class="order-button" onclick="orderProduct('4- شيت متابعة العملاء والمبيعات بالعمولة', '$25'); return false;">اطلب المنتج عبر واتساب</a>
+              <a
+                href="#"
+                class="order-button"
+                onclick="orderProduct('4- شيت متابعة العملاء والمبيعات بالعمولة', '$25'); return false;"
+              >
+                اطلب المنتج عبر واتساب
+              </a>
             </div>
           </div>
         </article>
 
-        <!-- 5 -->
+        <!-- 5. AI E-COMMERCE TOOLKIT - Business Dashboard -->
         <article class="product-card" data-cat="sheets">
           <div class="product-media-box">
-            <img decoding="async" loading="lazy" class="product-image" src="images/ai-ecommerce-dashboard.jpg" alt="AI E-COMMERCE TOOLKIT - Business Dashboard" />
+            <img decoding="async" loading="lazy"
+              class="product-image"
+              src="images/ai-ecommerce-dashboard.jpg"
+              alt="AI E-COMMERCE TOOLKIT - Business Dashboard"
+            />
           </div>
           <div class="product-info">
             <span class="card-top-tag badge-new">AI Toolkit ✨</span>
             <h3>5- AI E-COMMERCE TOOLKIT - Business Dashboard</h3>
-            <p>لوحة قيادة الأعمال ضمن منظومة حقيبة الذكاء الاصطناعي للمتاجر الإلكترونية لمتابعة مؤشرات الأداء والأرباح والمبيعات، مع إمكانية الحصول على الحقيبة بباقاتها الثلاث.</p>
+            <p>
+              لوحة قيادة الأعمال ضمن منظومة حقيبة الذكاء الاصطناعي للمتاجر الإلكترونية
+              لمتابعة مؤشرات الأداء والأرباح والمبيعات، مع إمكانية الحصول على الحقيبة بباقاتها الثلاث.
+            </p>
+
             <div class="service-packages">
               <div class="service-package">
-                <div class="service-package-head"><strong>📦 النسخة الأساسية (Basic)</strong><span>$9</span></div>
+                <div class="service-package-head">
+                  <strong>📦 النسخة الأساسية (Basic)</strong>
+                  <span>$9</span>
+                </div>
                 <p>دليل مكتبة الأوامر الاحترافية (8 وحدات) + دليل البدء السريع (PDF).</p>
               </div>
+
               <div class="service-package">
-                <div class="service-package-head"><strong>⭐ النسخة الاحترافية (Pro)</strong><span>$19</span></div>
+                <div class="service-package-head">
+                  <strong>⭐ النسخة الاحترافية (Pro)</strong>
+                  <span>$19</span>
+                </div>
                 <p>الدليل الكامل + حزمة القوالب الجاهزة (المنافسين، المحتوى، ردود واتساب).</p>
               </div>
+
               <div class="service-package">
-                <div class="service-package-head"><strong>💎 النسخة المتكاملة (Complete)</strong><span>$29</span></div>
+                <div class="service-package-head">
+                  <strong>💎 النسخة المتكاملة (Complete)</strong>
+                  <span>$29</span>
+                </div>
                 <p>الدليل + القوالب + لوحة التحكم المالية والشاملة (Business Dashboard).</p>
               </div>
             </div>
+
             <div class="service-order-buttons">
-              <a href="#" class="order-button" onclick="orderProduct('5- AI E-COMMERCE TOOLKIT - النسخة الأساسية (Basic)', '$9'); return false;">اطلب النسخة الأساسية – $9</a>
-              <a href="#" class="order-button" onclick="orderProduct('5- AI E-COMMERCE TOOLKIT - النسخة الاحترافية (Pro)', '$19'); return false;">اطلب النسخة الاحترافية – $19</a>
-              <a href="#" class="order-button" onclick="orderProduct('5- AI E-COMMERCE TOOLKIT - Business Dashboard المتكاملة', '$29'); return false;">اطلب النسخة المتكاملة – $29</a>
+              <a
+                href="#"
+                class="order-button"
+                onclick="orderProduct('5- AI E-COMMERCE TOOLKIT - النسخة الأساسية (Basic)', '$9'); return false;"
+              >
+                اطلب النسخة الأساسية – $9
+              </a>
+              <a
+                href="#"
+                class="order-button"
+                onclick="orderProduct('5- AI E-COMMERCE TOOLKIT - النسخة الاحترافية (Pro)', '$19'); return false;"
+              >
+                اطلب النسخة الاحترافية – $19
+              </a>
+              <a
+                href="#"
+                class="order-button"
+                onclick="orderProduct('5- AI E-COMMERCE TOOLKIT - Business Dashboard المتكاملة', '$29'); return false;"
+              >
+                اطلب النسخة المتكاملة – $29
+              </a>
             </div>
           </div>
         </article>
 
-        <!-- 6 -->
+        <!-- 6. شيت إدارة المخزون وحساب صافي الربح للمتاجر الإلكترونية -->
         <article class="product-card" data-cat="sheets">
           <div class="product-media-box landscape-card">
-            <img decoding="async" loading="lazy" class="product-image" src="images/profit-tracker.jpg" alt="شيت إدارة المخزون وحساب صافي الربح للمتاجر الإلكترونية" />
+            <img decoding="async" loading="lazy"
+              class="product-image"
+              src="images/profit-tracker.jpg"
+              alt="شيت إدارة المخزون وحساب صافي الربح للمتاجر الإلكترونية"
+            />
           </div>
           <div class="product-info">
             <span class="card-top-tag badge-updated">مُحدّث 🔄</span>
             <h3>6- شيت إدارة المخزون وحساب صافي الربح للمتاجر الإلكترونية</h3>
-            <p>النسخة المحدثة لإدارة مخزون المتاجر الإلكترونية ومتابعة المبيعات والتكاليف وحساب صافي الأرباح بوضوح وتنظيم عالٍ.</p>
+            <p>
+              النسخة المحدثة لإدارة مخزون المتاجر الإلكترونية ومتابعة المبيعات والتكاليف
+              وحساب صافي الأرباح بوضوح وتنظيم عالٍ.
+            </p>
             <div class="product-bottom">
               <div class="price-row">
                 <div class="product-price">$25 <small>نسخة محدثة</small></div>
-                <button type="button" class="preview-link-btn" onclick="openPreview('6- شيت إدارة المخزون وحساب صافي الربح للمتاجر الإلكترونية', 'images/profit-tracker.jpg', 'أداة متكاملة لمتابعة رصيد المنتجات، تكلفة الشراء، إيرادات المبيعات، وحساب صافي الربح لكل عملية وبشكل إجمالي.', '$25')">🔍 معاينة البطاقة</button>
+                <button
+                  type="button"
+                  class="preview-link-btn"
+                  onclick="openPreview(
+                    '6- شيت إدارة المخزون وحساب صافي الربح للمتاجر الإلكترونية',
+                    'images/profit-tracker.jpg',
+                    'أداة متكاملة لمتابعة رصيد المنتجات، تكلفة الشراء، إيرادات المبيعات، وحساب صافي الربح لكل عملية وبشكل إجمالي.',
+                    '$25'
+                  )"
+                >
+                  🔍 معاينة البطاقة
+                </button>
               </div>
-              <a href="#" class="order-button" onclick="orderProduct('6- شيت إدارة المخزون وحساب صافي الربح للمتاجر الإلكترونية', '$25'); return false;">اطلب المنتج عبر واتساب</a>
+              <a
+                href="#"
+                class="order-button"
+                onclick="orderProduct('6- شيت إدارة المخزون وحساب صافي الربح للمتاجر الإلكترونية', '$25'); return false;"
+              >
+                اطلب المنتج عبر واتساب
+              </a>
             </div>
           </div>
         </article>
 
-        <!-- 7 -->
+        <!-- 7. شيت إدارة ميزانية الإعلانات وحساب العائد ROAS & Ad Spend Tracker (الإصدار الإضافي) -->
         <article class="product-card" data-cat="sheets">
           <div class="product-media-box">
-            <img decoding="async" loading="lazy" class="product-image" src="images/roas-ad-spend-tracker-pro.jpg" alt="شيت إدارة ميزانية الإعلانات وحساب العائد ROAS & Ad Spend Tracker" />
+            <img decoding="async" loading="lazy"
+              class="product-image"
+              src="images/roas-ad-spend-tracker-pro.jpg"
+              alt="شيت إدارة ميزانية الإعلانات وحساب العائد ROAS & Ad Spend Tracker"
+            />
           </div>
           <div class="product-info">
             <span class="card-top-tag badge-new">إصدار متقدم ⚡</span>
             <h3>7- شيت إدارة ميزانية الإعلانات وحساب العائد ROAS & Ad Spend Tracker</h3>
-            <p>إصدار متقدم لتتبع الميزانيات الإعلانية وحساب العائد ROAS ونقطة التعادل ومراقبة ربحية الحملات التسويقية بكفاءة.</p>
+            <p>
+              إصدار متقدم لتتبع الميزانيات الإعلانية وحساب العائد ROAS ونقطة التعادل
+              ومراقبة ربحية الحملات التسويقية بكفاءة.
+            </p>
             <div class="product-bottom">
               <div class="price-row">
                 <div class="product-price">$25 <small>إصدار متقدم</small></div>
-                <button type="button" class="preview-link-btn" onclick="openPreview('7- شيت إدارة ميزانية الإعلانات وحساب العائد ROAS & Ad Spend Tracker', 'images/roas-ad-spend-tracker-pro.jpg', 'شيت عملي متقدم لمتابعة الإنفاق الإعلاني اليومي والشهري، حساب ROAS ونقطة التعادل، وتحديد الحملات الرابحة للتوسع.', '$25')">🔍 معاينة البطاقة</button>
+                <button
+                  type="button"
+                  class="preview-link-btn"
+                  onclick="openPreview(
+                    '7- شيت إدارة ميزانية الإعلانات وحساب العائد ROAS & Ad Spend Tracker',
+                    'images/roas-ad-spend-tracker-pro.jpg',
+                    'شيت عملي متقدم لمتابعة الإنفاق الإعلاني اليومي والشهري، حساب ROAS ونقطة التعادل، وتحديد الحملات الرابحة للتوسع.',
+                    '$25'
+                  )"
+                >
+                  🔍 معاينة البطاقة
+                </button>
               </div>
-              <a href="#" class="order-button" onclick="orderProduct('7- شيت إدارة ميزانية الإعلانات وحساب العائد ROAS & Ad Spend Tracker', '$25'); return false;">اطلب المنتج عبر واتساب</a>
+              <a
+                href="#"
+                class="order-button"
+                onclick="orderProduct('7- شيت إدارة ميزانية الإعلانات وحساب العائد ROAS & Ad Spend Tracker', '$25'); return false;"
+              >
+                اطلب المنتج عبر واتساب
+              </a>
             </div>
           </div>
         </article>
 
-        <!-- 8. الكتب -->
+        <!-- حزمة التحرر من إدمان الهاتف -->
         <article class="product-card" data-cat="books">
           <div class="product-media-box landscape-card">
-            <img decoding="async" loading="lazy" class="product-image" src="images/phone-detox.jpg" alt="حزمة التحرر من إدمان الهاتف" />
+            <img decoding="async" loading="lazy"
+              class="product-image"
+              src="images/phone-detox.jpg"
+              alt="حزمة التحرر من إدمان الهاتف"
+            />
           </div>
           <div class="product-info">
             <span class="card-top-tag badge-bundle">10 كتب 📚</span>
             <h3>حزمة التحرر من إدمان الهاتف</h3>
-            <p>حزمة رقمية متكاملة تضم 10 كتب: خمسة كتب باللغة العربية وخمسة باللغة الإنجليزية، لمساعدتك على تقليل استخدام الهاتف واستعادة التركيز. يمكنك اختيار المجموعة العربية أو الإنجليزية.</p>
+            <p>
+              حزمة رقمية متكاملة تضم 10 كتب:
+              خمسة كتب باللغة العربية وخمسة باللغة الإنجليزية،
+              لمساعدتك على تقليل استخدام الهاتف واستعادة التركيز.
+              يمكنك اختيار المجموعة العربية أو الإنجليزية.
+            </p>
             <div class="product-bottom">
               <div class="price-row">
                 <div class="product-price">$39 <small>للحزمة الكاملة</small></div>
-                <button type="button" class="preview-link-btn" onclick="openPreview('حزمة التحرر من إدمان الهاتف (10 كتب عربي + إنجليزي)', 'images/phone-detox.jpg', 'حزمة تضم 10 كتب رقمية (5 عربية و5 إنجليزية) بخطوات عملية لاستعادة التركيز وتقليل التشتت الرقمي.', '$39')">🔍 معاينة البطاقة</button>
+                <button
+                  type="button"
+                  class="preview-link-btn"
+                  onclick="openPreview(
+                    'حزمة التحرر من إدمان الهاتف (10 كتب عربي + إنجليزي)',
+                    'images/phone-detox.jpg',
+                    'حزمة تضم 10 كتب رقمية (5 عربية و5 إنجليزية) بخطوات عملية لاستعادة التركيز وتقليل التشتت الرقمي.',
+                    '$39'
+                  )"
+                >
+                  🔍 معاينة البطاقة
+                </button>
               </div>
-              <a href="#" class="order-button" onclick="orderProduct('حزمة التحرر من إدمان الهاتف - المجموعة الكاملة المكونة من 10 كتب', '$39'); return false;">اطلب الحزمة عبر واتساب</a>
+              <a
+                href="#"
+                class="order-button"
+                onclick="orderProduct('حزمة التحرر من إدمان الهاتف - المجموعة الكاملة المكونة من 10 كتب', '$39'); return false;"
+              >
+                اطلب الحزمة عبر واتساب
+              </a>
             </div>
           </div>
         </article>
 
-        <!-- 9. السيرة الذاتية -->
+        <!-- خدمة السيرة الذاتية والموقع الشخصي -->
         <article class="product-card" data-cat="services">
           <div class="product-media-box landscape-card">
-            <img decoding="async" loading="lazy" class="product-image" src="images/cv-website-service.jpg" alt="خدمة تصميم سيرة ذاتية احترافية وموقع شخصي تفاعلي مع رمز QR" />
+            <img decoding="async" loading="lazy"
+              class="product-image"
+              src="images/cv-website-service.jpg"
+              alt="خدمة تصميم سيرة ذاتية احترافية وموقع شخصي تفاعلي مع رمز QR"
+            />
           </div>
           <div class="product-info">
             <span class="card-top-tag badge-new">3 باقات 🪪</span>
             <h3>السيرة الذاتية الذكية | CV احترافي + موقع شخصي تفاعلي مع QR</h3>
-            <p>حوّل سيرتك الذاتية إلى هوية مهنية رقمية متكاملة. تصميم عصري بالكحلي والذهبي، وإعادة صياغة بياناتك، مع موقع شخصي يعرض خبراتك ومهاراتك وإنجازاتك.</p>
+            <p>
+              حوّل سيرتك الذاتية إلى هوية مهنية رقمية متكاملة.
+              تصميم عصري بالكحلي والذهبي، وإعادة صياغة بياناتك،
+              مع موقع شخصي يعرض خبراتك ومهاراتك وإنجازاتك.
+            </p>
+
             <div class="service-packages">
               <div class="service-package">
-                <div class="service-package-head"><strong>🥉 الباقة الأساسية</strong><span>$15</span></div>
-                <p>سيرة ذاتية احترافية، إعادة صياغة النبذة والمهارات والخبرات، وملف PDF جاهز للطباعة والإرسال.</p>
+                <div class="service-package-head">
+                  <strong>🥉 الباقة الأساسية</strong>
+                  <span>$15</span>
+                </div>
+                <p>
+                  سيرة ذاتية احترافية، إعادة صياغة النبذة
+                  والمهارات والخبرات، وملف PDF جاهز للطباعة والإرسال.
+                </p>
               </div>
+
               <div class="service-package">
-                <div class="service-package-head"><strong>🥈 الباقة الاحترافية</strong><span>$35</span></div>
-                <p>كل مميزات الباقة الأساسية، بالإضافة إلى موقع شخصي متوافق مع الجوال، ورابط مباشر ورمز QR وأزرار التواصل.</p>
+                <div class="service-package-head">
+                  <strong>🥈 الباقة الاحترافية</strong>
+                  <span>$35</span>
+                </div>
+                <p>
+                  كل مميزات الباقة الأساسية، بالإضافة إلى موقع
+                  شخصي متوافق مع الجوال، ورابط مباشر ورمز QR
+                  وأزرار التواصل.
+                </p>
               </div>
+
               <div class="service-package">
-                <div class="service-package-head"><strong>🥇 الباقة المتكاملة</strong><span>$50</span></div>
-                <p>كل مميزات الباقة الاحترافية، بالإضافة إلى تحسين حساب LinkedIn وكتابة نبذة مهنية وتنسيق الخبرات والمهارات.</p>
+                <div class="service-package-head">
+                  <strong>🥇 الباقة المتكاملة</strong>
+                  <span>$50</span>
+                </div>
+                <p>
+                  كل مميزات الباقة الاحترافية، بالإضافة إلى
+                  تحسين حساب LinkedIn وكتابة نبذة مهنية
+                  وتنسيق الخبرات والمهارات.
+                </p>
               </div>
             </div>
-            <p>مدة التسليم: من 3 إلى 5 أيام عمل بعد استلام البيانات. تشمل الخدمة تعديلين مجانيين بعد المعاينة. استضافة الموقع برابط مجاني، ولا تشمل شراء نطاق خاص.</p>
+
+            <p>
+              مدة التسليم: من 3 إلى 5 أيام عمل بعد استلام البيانات.
+              تشمل الخدمة تعديلين مجانيين بعد المعاينة.
+              استضافة الموقع برابط مجاني، ولا تشمل شراء نطاق خاص.
+            </p>
+
             <div class="service-order-buttons">
-              <a href="#" class="order-button" onclick="orderProduct('خدمة السيرة الذاتية الذكية - الباقة الأساسية', '$15'); return false;">اطلب الباقة الأساسية – $15</a>
-              <a href="#" class="order-button" onclick="orderProduct('خدمة السيرة الذاتية الذكية - الباقة الاحترافية مع الموقع الشخصي ورمز QR', '$35'); return false;">اطلب الباقة الاحترافية – $35</a>
-              <a href="#" class="order-button" onclick="orderProduct('خدمة السيرة الذاتية الذكية - الباقة المتكاملة مع تحسين LinkedIn', '$50'); return false;">اطلب الباقة المتكاملة – $50</a>
+              <a
+                href="#"
+                class="order-button"
+                onclick="orderProduct('خدمة السيرة الذاتية الذكية - الباقة الأساسية', '$15'); return false;"
+              >
+                اطلب الباقة الأساسية – $15
+              </a>
+              <a
+                href="#"
+                class="order-button"
+                onclick="orderProduct('خدمة السيرة الذاتية الذكية - الباقة الاحترافية مع الموقع الشخصي ورمز QR', '$35'); return false;"
+              >
+                اطلب الباقة الاحترافية – $35
+              </a>
+              <a
+                href="#"
+                class="order-button"
+                onclick="orderProduct('خدمة السيرة الذاتية الذكية - الباقة المتكاملة مع تحسين LinkedIn', '$50'); return false;"
+              >
+                اطلب الباقة المتكاملة – $50
+              </a>
             </div>
+
             <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:12px;">
-              <a href="https://waddah-alzulail.netlify.app/" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" class="preview-link-btn">📄 معاينة السيرة الذاتية — النموذج الأول</a>
-              <a href="https://alhjwrywdah86-ship-it.github.io/Wadhah-Site-/" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" class="preview-link-btn">📄 معاينة السيرة الذاتية — النموذج الثاني</a>
+              <a href="https://waddah-alzulail.netlify.app/" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" onclick="openExternalSafe(event, this.href)" class="preview-link-btn">📄 معاينة السيرة الذاتية — النموذج الأول</a>
+              <a href="https://alhjwrywdah86-ship-it.github.io/Wadhah-Site-/" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" onclick="openExternalSafe(event, this.href)" class="preview-link-btn">📄 معاينة السيرة الذاتية — النموذج الثاني</a>
             </div>
           </div>
         </article>
 
-        <!-- 10. SMART-HOTSPOT-PRO1 -->
+        <!-- SMART-HOTSPOT-PRO1 -->
         <article class="product-card" data-cat="networks">
           <div class="product-media-box">
             <img decoding="async" loading="lazy" class="product-image" src="images/SMART-HOTSPOT-PRO1.png" alt="SMART-HOTSPOT-PRO1 نظام إدارة شبكات الإنترنت المحلية" />
@@ -513,19 +1439,26 @@
           <div class="product-info">
             <span class="card-top-tag badge-new">نظام شبكات محلي 📡</span>
             <h3>SMART-HOTSPOT-PRO1 — نظام إدارة شبكات الإنترنت المحلية</h3>
-            <p>بوابة دخول احترافية لمشتركي شبكات الإنترنت المحلية، تتيح إدخال رقم كرت الاشتراك وعرض واجهة تحمل هوية الشبكة. يتضمن النظام أدوات لإدارة الكروت وإصدار ما يصل إلى 500 كرت، مع دعم رمز QR وخيارات تخصيص الاسم والشعار والألوان واللغتين العربية والإنجليزية.</p>
-            <p>يتطلب تشغيل وظائف الإدارة والربط السحابي إعداد الخدمات المتوافقة وبيانات الشبكة بحسب بيئة المشتري. لا يشمل السعر الأساسي التركيب الميداني أو شراء أجهزة الشبكة.</p>
+            <p>
+              بوابة دخول احترافية لمشتركي شبكات الإنترنت المحلية، تتيح إدخال رقم كرت الاشتراك
+              وعرض واجهة تحمل هوية الشبكة. يتضمن النظام أدوات لإدارة الكروت وإصدار ما يصل إلى
+              500 كرت، مع دعم رمز QR وخيارات تخصيص الاسم والشعار والألوان واللغتين العربية والإنجليزية.
+            </p>
+            <p>
+              يتطلب تشغيل وظائف الإدارة والربط السحابي إعداد الخدمات المتوافقة وبيانات الشبكة
+              بحسب بيئة المشتري. لا يشمل السعر الأساسي التركيب الميداني أو شراء أجهزة الشبكة.
+            </p>
             <div class="product-bottom">
               <div class="price-row">
                 <div class="product-price">$63 <small>بدلاً من $76</small></div>
-                <a class="preview-link-btn" href="https://alhjwrywdah86-ship-it.github.io/SMART-HOTSPOT-PRO/index.html?net=ALFATH" target="_blank" rel="noopener noreferrer">🌐 معاينة وتجربة مباشرة</a>
+                <a class="preview-link-btn" href="https://alhjwrywdah86-ship-it.github.io/SMART-HOTSPOT-PRO/index.html?net=ALFATH" target="_blank" rel="noopener">🌐 معاينة وتجربة مباشرة</a>
               </div>
               <a href="#" class="order-button" onclick="orderProduct('SMART-HOTSPOT-PRO1 — نظام إدارة شبكات الإنترنت المحلية', '$63'); return false;">اطلب النظام عبر واتساب</a>
             </div>
           </div>
         </article>
 
-        <!-- 11. SMART-HOTSPOT-PRO2 -->
+        <!-- SMART-HOTSPOT-PRO2 -->
         <article class="product-card" data-cat="networks">
           <div class="product-media-box">
             <img decoding="async" loading="lazy" class="product-image" src="images/SMART-HOTSPOT-PRO2.png" alt="SMART-HOTSPOT-PRO2 الجيل الثاني لإدارة شبكات الإنترنت والمحافظ الإلكترونية" />
@@ -533,19 +1466,27 @@
           <div class="product-info">
             <span class="card-top-tag badge-new">الجيل الثاني ✨</span>
             <h3>SMART-HOTSPOT-PRO2 — الجيل الثاني لإدارة شبكات الإنترنت والمحافظ الإلكترونية</h3>
-            <p>واجهة متطورة لشبكات الإنترنت المحلية تجمع بين عرض باقات الاشتراك وطرق الدفع عبر المحافظ الإلكترونية والبنوك، مع البحث عن الباقات وإرشادات نقاط البيع. تتيح إعداد بيانات الشبكة والباقات والألوان ووسائل التواصل بما يناسب هوية المشغّل.</p>
-            <p>يدعم النظام إمكانات الربط مع MikroTik والخدمات السحابية المتوافقة وفق إعداد بيئة الشبكة وبياناتها. لا يشمل السعر الأساسي شراء الأجهزة أو التركيب والربط الميداني أو خدمات التخصيص الإضافية.</p>
+            <p>
+              واجهة متطورة لشبكات الإنترنت المحلية تجمع بين عرض باقات الاشتراك وطرق الدفع
+              عبر المحافظ الإلكترونية والبنوك، مع البحث عن الباقات وإرشادات نقاط البيع.
+              تتيح إعداد بيانات الشبكة والباقات والألوان ووسائل التواصل بما يناسب هوية المشغّل.
+            </p>
+            <p>
+              يدعم النظام إمكانات الربط مع MikroTik والخدمات السحابية المتوافقة وفق إعداد
+              بيئة الشبكة وبياناتها. لا يشمل السعر الأساسي شراء الأجهزة أو التركيب والربط
+              الميداني أو خدمات التخصيص الإضافية.
+            </p>
             <div class="product-bottom">
               <div class="price-row">
                 <div class="product-price">$88 <small>بدلاً من $101</small></div>
-                <a class="preview-link-btn" href="https://alhjwrywdah86-ship-it.github.io/-SMART-HOTSPOT-PRO-V2/" target="_blank" rel="noopener noreferrer">🌐 معاينة وتجربة مباشرة</a>
+                <a class="preview-link-btn" href="https://alhjwrywdah86-ship-it.github.io/-SMART-HOTSPOT-PRO-V2/" target="_blank" rel="noopener">🌐 معاينة وتجربة مباشرة</a>
               </div>
               <a href="#" class="order-button" onclick="orderProduct('SMART-HOTSPOT-PRO2 — الجيل الثاني لإدارة شبكات الإنترنت والمحافظ الإلكترونية', '$88'); return false;">اطلب النظام عبر واتساب</a>
             </div>
           </div>
         </article>
 
-        <!-- 12. المدرس الذكي -->
+        <!-- المدرس الذكي AL-MUALLIM AI -->
         <article class="product-card" data-cat="education">
           <div class="product-media-box">
             <img decoding="async" loading="lazy" class="product-image" src="images/al-muallim-ai.jpg" alt="المدرس الذكي AL-MUALLIM AI منصة تعليمية عربية" />
@@ -570,15 +1511,15 @@
             <p><small>الميزات الذكية تحتاج اتصالاً بالإنترنت وإعداد خادم الذكاء الاصطناعي.</small></p>
             <div class="product-bottom">
               <div class="price-row">
-                <div class="product-price"></div>
-                <a class="preview-link-btn" href="https://alhjwrywdah86-ship-it.github.io/al-muallim-ai1/" target="_blank" rel="noopener noreferrer">🌐 معاينة وتجربة مباشرة</a>
+                <div class="product-price"><small>السعر يُحدد عند التواصل</small></div>
+                <a class="preview-link-btn" href="https://alhjwrywdah86-ship-it.github.io/al-muallim-ai1/" target="_blank" rel="noopener">🌐 معاينة وتجربة مباشرة</a>
               </div>
               <a href="#" class="order-button" onclick="orderProduct('المدرس الذكي AL-MUALLIM AI — من كتابك المدرسي إلى تعلّم تفاعلي', 'يُحدد عند التواصل'); return false;">اطلب المنصة عبر واتساب</a>
             </div>
           </div>
         </article>
 
-        <!-- 13. منصة أثر -->
+        <!-- منصة أثر ATHAR-AI2 -->
         <article class="product-card" data-cat="athar">
           <div class="product-media-box landscape-card">
             <img decoding="async" loading="lazy" class="product-image" src="images/athar-ai2.jpg" alt="منصة أثر ATHAR-AI2 لجدولة ونشر المحتوى" />
@@ -596,14 +1537,14 @@
             <div class="product-bottom">
               <div class="price-row">
                 <div class="product-price"><small>السعر يُحدد عند التواصل</small></div>
-                <a class="preview-link-btn" href="https://alhjwrywdah86-ship-it.github.io/ATHAR-AI2/" target="_blank" rel="noopener noreferrer">🌐 معاينة وتجربة مباشرة</a>
+                <a class="preview-link-btn" href="https://alhjwrywdah86-ship-it.github.io/ATHAR-AI2/" target="_blank" rel="noopener">🌐 معاينة وتجربة مباشرة</a>
               </div>
               <a href="#" class="order-button" onclick="orderProduct('منصة أثر ATHAR-AI2 — جدولة ونشر آلي للمحتوى وصدقة جارية', 'يُحدد عند التواصل'); return false;">اطلب المنصة عبر واتساب</a>
             </div>
           </div>
         </article>
 
-        <!-- 14. نور كيدز -->
+        <!-- منصة NOUR KIDS AI – نور كيدز -->
         <article class="product-card" data-cat="education">
           <div class="product-media-box portrait-card">
             <img decoding="async" loading="lazy" class="product-image" src="images/nour-kids-card.png" alt="منصة NOUR KIDS AI – نور كيدز" />
@@ -611,18 +1552,20 @@
           <div class="product-info">
             <span class="card-top-tag badge-new">منصة تعليمية 🎓</span>
             <h3>منصة NOUR KIDS AI – نور كيدز</h3>
-            <p>نور كيدز هو تطبيق تعليم تفاعلي ذكي للأطفال من عمر 3 إلى 10 سنوات، يهدف إلى جعل التعلم ممتعاً من خلال الألعاب والأنشطة التعليمية والتفاعل الصوتي مع المعلم الذكي «نور». يضم ستة عوالم تعليمية تشمل القرآن الكريم، واللغة العربية، واللغة الإنجليزية، والرياضيات، وعالم الحيوانات، والتعليم بالذكاء الاصطناعي.</p>
+            <p>
+              نور كيدز هو تطبيق تعليم تفاعلي ذكي للأطفال من عمر 3 إلى 10 سنوات، يهدف إلى جعل التعلم ممتعاً من خلال الألعاب والأنشطة التعليمية والتفاعل الصوتي مع المعلم الذكي «نور». يضم ستة عوالم تعليمية تشمل القرآن الكريم، واللغة العربية، واللغة الإنجليزية، والرياضيات، وعالم الحيوانات، والتعليم بالذكاء الاصطناعي.
+            </p>
             <div class="product-bottom">
               <div class="price-row">
-                <div class="product-price"></div>
-                <a class="preview-link-btn" href="https://alhjwrywdah86-ship-it.github.io/nour-kids/" target="_blank" rel="noopener noreferrer">🌐 معاينة وتجربة مباشرة</a>
+                <div class="product-price"><small>السعر يُحدد عند التواصل</small></div>
+                <a class="preview-link-btn" href="https://alhjwrywdah86-ship-it.github.io/nour-kids/" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" onclick="openExternalSafe(event, this.href)">🌐 معاينة وتجربة مباشرة</a>
               </div>
               <a href="#" class="order-button" onclick="orderProduct('منصة NOUR KIDS AI – نور كيدز', 'يُحدد عند التواصل'); return false;">اطلب المنصة عبر واتساب</a>
             </div>
           </div>
         </article>
 
-        <!-- 15. المعلم المحترف -->
+        <!-- تطبيق المعلم العربي المحترف -->
         <article class="product-card" data-cat="education">
           <div class="product-media-box portrait-card">
             <img decoding="async" loading="lazy" class="product-image" src="images/pro-teacher-card.png" alt="المعلم المحترف | منصة التعليم الذكية وإدارة الفصول والاختبارات" />
@@ -630,7 +1573,9 @@
           <div class="product-info">
             <span class="card-top-tag badge-new">معلم محترف 🎓</span>
             <h3>المعلم المحترف | منصة التعليم الذكية وإدارة الفصول والاختبارات</h3>
-            <p>منصة تعليمية متكاملة من إعداد وتأسيس أ. وضاح الزليل (وضاح للنشر الرقمي)، تجمع بين الإدارة الصفية اليومية، إعداد المحتوى، الاختبارات الإلكترونية، وأدوات الذكاء الاصطناعي في قائمة جانبية واحدة منظمة، مع رؤية واضحة: «العودة للحضور الملموس والواقعية في التربية والتدريس».</p>
+            <p>
+              منصة تعليمية متكاملة من إعداد وتأسيس أ. وضاح الزليل (وضاح للنشر الرقمي)، تجمع بين الإدارة الصفية اليومية، إعداد المحتوى، الاختبارات الإلكترونية، وأدوات الذكاء الاصطناعي في قائمة جانبية واحدة منظمة، مع رؤية واضحة: «العودة للحضور الملموس والواقعية في التربية والتدريس».
+            </p>
             <ul style="padding-inline-start:20px;line-height:1.9">
               <li>الإدارة والمتابعة اليومية: لوحة التحكم الرئيسية، إدارة الفصول والحضور، ومكتبتي الشخصية الحافظة لحفظ المواد والملفات.</li>
               <li>التحضير والمحتوى التعليمي: المكتبة المنهجية الجاهزة، مخطط الدرس الذكي، مولد العروض التقديمية، وبنك الأسئلة الذكي.</li>
@@ -638,11 +1583,13 @@
               <li>المنظومة العالمية والمجتمع: مجتمع المعلمين، الشهادات الرقمية، والبحث الشامل والذكي.</li>
               <li>الإدارة والخصوصية والنسخ الاحتياطي: الاشتراكات والترقية (فئة معلم محترف)، النسخ الاحتياطي للأرقام، الشروط والخصوصية، الصفحة التعريفية، وقسم المؤسس والرؤية (فلسفة وضاح الزليل).</li>
             </ul>
-            <p>طريقة الاستخدام: افتح التطبيق وتنقّل بين الأدوات من القائمة الجانبية حسب هدف الحصة (تحضير، حضور، اختبارات، أو تحليلات). استخدم النسخ الاحتياطي للأرقام بشكل دوري لحفظ بياناتك، وراجع الشروط والخصوصية والصفحة التعريفية عند مشاركة المنصة مع فريق العمل. لطلب النسخة المدرسية أو التخصيص أو الدعم الفني، تواصل عبر قنوات متجر اليماني | ALYAMANI STORE.</p>
+            <p>
+              طريقة الاستخدام: افتح التطبيق وتنقّل بين الأدوات من القائمة الجانبية حسب هدف الحصة (تحضير، حضور، اختبارات، أو تحليلات). استخدم النسخ الاحتياطي للأرقام بشكل دوري لحفظ بياناتك، وراجع الشروط والخصوصية والصفحة التعريفية عند مشاركة المنصة مع فريق العمل. لطلب النسخة المدرسية أو التخصيص أو الدعم الفني، تواصل عبر قنوات متجر اليماني | ALYAMANI STORE.
+            </p>
             <div class="product-bottom">
               <div class="price-row">
-                <div class="product-price"></div>
-                <a class="preview-link-btn" href="https://remix-remix-648694958321.europe-west1.run.app/" target="_blank" rel="noopener noreferrer">🌐 معاينة وتجربة مباشرة</a>
+                <div class="product-price"><small>السعر يُحدد عند التواصل</small></div>
+                <a class="preview-link-btn" href="https://remix-remix-648694958321.europe-west1.run.app/" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" onclick="openExternalSafe(event, this.href)">🌐 معاينة وتجربة مباشرة</a>
               </div>
               <a href="#" class="order-button" onclick="orderProduct('المعلم المحترف | منصة التعليم الذكية وإدارة الفصول والاختبارات', 'يُحدد عند التواصل'); return false;">اطلب المنصة عبر واتساب</a>
             </div>
@@ -653,69 +1600,147 @@
     </div>
   </section>
 
+  <!-- مميزات المتجر -->
   <section class="section" id="features">
     <div class="container">
       <div class="section-title">
         <h2>لماذا تختار متجر اليماني؟</h2>
         <p>نسعى لتقديم تجربة شراء رقمية مميزة</p>
       </div>
+
       <div class="features">
-        <div class="feature"><div class="icon">🛡️</div><h3>شراء آمن</h3><p>اهتمام براحة وثقة عملائنا</p></div>
-        <div class="feature"><div class="icon">⚡</div><h3>تسليم سريع</h3><p>تسليم المنتجات الرقمية بعد تأكيد الطلب</p></div>
-        <div class="feature"><div class="icon">🎧</div><h3>دعم فني</h3><p>نحرص على مساعدة عملائنا</p></div>
-        <div class="feature"><div class="icon">💎</div><h3>جودة عالية</h3><p>منتجات رقمية عملية ومنظمة</p></div>
+        <div class="feature">
+          <div class="icon">🛡️</div>
+          <h3>شراء آمن</h3>
+          <p>اهتمام براحة وثقة عملائنا</p>
+        </div>
+
+        <div class="feature">
+          <div class="icon">⚡</div>
+          <h3>تسليم سريع</h3>
+          <p>تسليم المنتجات الرقمية بعد تأكيد الطلب</p>
+        </div>
+
+        <div class="feature">
+          <div class="icon">🎧</div>
+          <h3>دعم فني</h3>
+          <p>نحرص على مساعدة عملائنا</p>
+        </div>
+
+        <div class="feature">
+          <div class="icon">💎</div>
+          <h3>جودة عالية</h3>
+          <p>منتجات رقمية عملية ومنظمة</p>
+        </div>
       </div>
     </div>
   </section>
 
+  <!-- عن المؤسس -->
   <section class="section" id="about">
     <div class="container">
       <div class="section-title">
         <h2>عن مؤسس متجر اليماني</h2>
         <p>وراء كل فكرة ناجحة رؤية وطموح</p>
       </div>
+
       <div class="founder-box">
-        <img class="founder-image" loading="lazy" decoding="async" src="images/founder.jpg" alt="وضاح أحمد حسن الزليل مؤسس متجر اليماني" />
+        <img
+          class="founder-image" loading="lazy" decoding="async"
+          src="images/founder.jpg"
+          alt="وضاح أحمد حسن الزليل مؤسس متجر اليماني"
+        />
+
         <div class="founder-info">
           <h3>وضاح أحمد حسن الزليل</h3>
-          <div class="role">Founder & CEO – ALYAMANI STORE</div>
-          <p>مؤسس متجر اليماني، صاحب رؤية تهدف إلى تقديم منتجات وحلول رقمية عملية تساعد الأفراد وأصحاب الأعمال على تطوير مهاراتهم وتنظيم أعمالهم وتحويل المعرفة إلى إنجاز.</p>
+          <div class="role">
+            Founder & CEO – ALYAMANI STORE
+          </div>
+          <p>
+            مؤسس متجر اليماني، صاحب رؤية تهدف إلى تقديم
+            منتجات وحلول رقمية عملية تساعد الأفراد وأصحاب
+            الأعمال على تطوير مهاراتهم وتنظيم أعمالهم
+            وتحويل المعرفة إلى إنجاز.
+          </p>
         </div>
       </div>
     </div>
   </section>
 
+  <!-- التواصل -->
   <section class="section" id="contact">
     <div class="container">
       <div class="contact-box">
         <h2>يسعدنا تواصلك معنا</h2>
-        <p>لديك استفسار حول أحد المنتجات؟ تواصل معنا عبر واتساب وسنكون سعداء بمساعدتك.</p>
-        <a class="main-button" href="https://wa.me/967739981457" target="_blank" rel="noopener">تواصل معنا عبر واتساب</a>
+        <p>
+          لديك استفسار حول أحد المنتجات؟
+          تواصل معنا عبر واتساب وسنكون سعداء بمساعدتك.
+        </p>
+        <a
+          class="main-button"
+          href="https://wa.me/967739981457"
+          target="_blank"
+          rel="noopener"
+        >
+          تواصل معنا عبر واتساب
+        </a>
       </div>
     </div>
   </section>
 
+  <!-- التذييل -->
   <footer>
-    <p><strong>اليماني 🇾🇪 | ALYAMANI STORE</strong></p>
+    <p>
+      <strong>اليماني 🇾🇪 | ALYAMANI STORE</strong>
+    </p>
     <p>حلول رقمية ذكية .. لنجاح أكبر</p>
-    <p>جميع الحقوق محفوظة © <span id="year"></span> متجر اليماني</p>
+    <p>
+      جميع الحقوق محفوظة ©
+      <span id="year"></span>
+      متجر اليماني
+    </p>
   </footer>
 
-  <a class="whatsapp-float" href="https://wa.me/967739981457" target="_blank" rel="noopener" aria-label="تواصل عبر واتساب">💬</a>
+  <!-- زر واتساب العائم -->
+  <a
+    class="whatsapp-float"
+    href="https://wa.me/967739981457"
+    target="_blank"
+    rel="noopener"
+    aria-label="تواصل عبر واتساب"
+  >
+    💬
+  </a>
 
+  <!-- نافذة المعاينة السريعة -->
   <div class="modal-backdrop" id="previewModal" onclick="closePreviewOnBackdrop(event)">
     <div class="modal-card">
       <button type="button" class="modal-close" onclick="closePreview()" aria-label="إغلاق">✕</button>
       <h3 id="modalTitle"></h3>
       <img id="modalImg" src="" alt="" />
       <p id="modalDesc"></p>
-      <div class="price-row"><div class="product-price" id="modalPrice"></div></div>
+      <div class="price-row">
+        <div class="product-price" id="modalPrice"></div>
+      </div>
       <a href="#" class="order-button" id="modalOrderBtn">اطلب المنتج عبر واتساب الآن</a>
     </div>
   </div>
 
+  <!-- وظائف الطلب والتصفية والمعاينة -->
   <script>
     const WHATSAPP_PHONE = "967739981457";
+
+    function openExternalSafe(e, url) {
+      e.preventDefault();
+      try {
+        const win = window.open(url, "_blank", "noopener,noreferrer");
+        if (!win) {
+          window.location.assign(url);
+        }
+      } catch (_) {
+        window.location.assign(url);
+      }
+    }
 
     function buildWhatsAppUrl(productName, price) {
       const message =
@@ -733,8 +1758,13 @@
     function filterItems(cat, btn) {
       document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
       btn.classList.add("active");
+
       document.querySelectorAll(".product-card").forEach(card => {
-        card.style.display = (cat === "all" || card.dataset.cat === cat) ? "flex" : "none";
+        if (cat === "all" || card.dataset.cat === cat) {
+          card.style.display = "flex";
+        } else {
+          card.style.display = "none";
+        }
       });
     }
 
@@ -744,13 +1774,26 @@
       document.getElementById("modalImg").alt = title;
       document.getElementById("modalDesc").textContent = desc;
       document.getElementById("modalPrice").textContent = price;
+
       const orderBtn = document.getElementById("modalOrderBtn");
-      orderBtn.onclick = function (e) { e.preventDefault(); orderProduct(title, price); };
+      orderBtn.onclick = function (e) {
+        e.preventDefault();
+        orderProduct(title, price);
+      };
+
       document.getElementById("previewModal").classList.add("open");
     }
 
-    function closePreview() { document.getElementById("previewModal").classList.remove("open"); }
-    function closePreviewOnBackdrop(e) { if (e.target.id === "previewModal") closePreview(); }
+    function closePreview() {
+      document.getElementById("previewModal").classList.remove("open");
+    }
+
+    function closePreviewOnBackdrop(e) {
+      if (e.target.id === "previewModal") {
+        closePreview();
+      }
+    }
+
     document.getElementById("year").textContent = new Date().getFullYear();
   </script>
 
