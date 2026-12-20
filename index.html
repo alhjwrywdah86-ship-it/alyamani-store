@@ -433,6 +433,18 @@
       object-fit: contain;
     }
 
+    /* ضبط البطاقات الطولية (4:5) لتطابق الإطار بالكامل بدون أشرطة جانبية */
+    .product-media-box.portrait-card {
+      aspect-ratio: auto;
+      background: #060e1b;
+    }
+
+    .product-media-box.portrait-card .product-image {
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+    }
+
     .product-info {
       padding: 20px;
       display: flex;
@@ -506,7 +518,6 @@
       font-size: 12px;
       font-weight: 600;
     }
-
 
     .preview-link-btn {
       background: transparent;
@@ -846,7 +857,7 @@
         padding: 42px 0;
       }
     }
-  
+
     /* ===== تحسينات الواجهة ===== */
     section[id] { scroll-margin-top: 110px; }
     header .navbar { padding-top: 6px; padding-bottom: 6px; gap: 6px; }
@@ -1414,8 +1425,8 @@
             </div>
 
             <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:12px;">
-              <a href="https://waddah-alzulail.netlify.app/" target="_blank" rel="noopener" class="preview-link-btn">📄 معاينة السيرة الذاتية — النموذج الأول</a>
-              <a href="https://alhjwrywdah86-ship-it.github.io/Wadhah-Site-/" target="_blank" rel="noopener" class="preview-link-btn">📄 معاينة السيرة الذاتية — النموذج الثاني</a>
+              <a href="https://waddah-alzulail.netlify.app/" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" onclick="openExternalSafe(event, this.href)" class="preview-link-btn">📄 معاينة السيرة الذاتية — النموذج الأول</a>
+              <a href="https://alhjwrywdah86-ship-it.github.io/Wadhah-Site-/" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" onclick="openExternalSafe(event, this.href)" class="preview-link-btn">📄 معاينة السيرة الذاتية — النموذج الثاني</a>
             </div>
           </div>
         </article>
@@ -1535,7 +1546,7 @@
 
         <!-- منصة NOUR KIDS AI – نور كيدز -->
         <article class="product-card" data-cat="education">
-          <div class="product-media-box">
+          <div class="product-media-box portrait-card">
             <img decoding="async" loading="lazy" class="product-image" src="images/nour-kids-card.png" alt="منصة NOUR KIDS AI – نور كيدز" />
           </div>
           <div class="product-info">
@@ -1547,7 +1558,7 @@
             <div class="product-bottom">
               <div class="price-row">
                 <div class="product-price"><small>السعر يُحدد عند التواصل</small></div>
-                <a class="preview-link-btn" href="https://alhjwrywdah86-ship-it.github.io/nour-kids/" target="_blank" rel="noopener">🌐 معاينة وتجربة مباشرة</a>
+                <a class="preview-link-btn" href="https://alhjwrywdah86-ship-it.github.io/nour-kids/" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" onclick="openExternalSafe(event, this.href)">🌐 معاينة وتجربة مباشرة</a>
               </div>
               <a href="#" class="order-button" onclick="orderProduct('منصة NOUR KIDS AI – نور كيدز', 'يُحدد عند التواصل'); return false;">اطلب المنصة عبر واتساب</a>
             </div>
@@ -1556,7 +1567,7 @@
 
         <!-- تطبيق المعلم العربي المحترف -->
         <article class="product-card" data-cat="education">
-          <div class="product-media-box">
+          <div class="product-media-box portrait-card">
             <img decoding="async" loading="lazy" class="product-image" src="images/pro-teacher-card.png" alt="المعلم المحترف | منصة التعليم الذكية وإدارة الفصول والاختبارات" />
           </div>
           <div class="product-info">
@@ -1578,7 +1589,7 @@
             <div class="product-bottom">
               <div class="price-row">
                 <div class="product-price"><small>السعر يُحدد عند التواصل</small></div>
-                <a class="preview-link-btn" href="https://remix-remix-648694958321.europe-west1.run.app/" target="_blank" rel="noopener">🌐 معاينة وتجربة مباشرة</a>
+                <a class="preview-link-btn" href="https://remix-remix-648694958321.europe-west1.run.app/" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" onclick="openExternalSafe(event, this.href)">🌐 معاينة وتجربة مباشرة</a>
               </div>
               <a href="#" class="order-button" onclick="orderProduct('المعلم المحترف | منصة التعليم الذكية وإدارة الفصول والاختبارات', 'يُحدد عند التواصل'); return false;">اطلب المنصة عبر واتساب</a>
             </div>
@@ -1719,6 +1730,18 @@
   <script>
     const WHATSAPP_PHONE = "967739981457";
 
+    function openExternalSafe(e, url) {
+      e.preventDefault();
+      try {
+        const win = window.open(url, "_blank", "noopener,noreferrer");
+        if (!win) {
+          window.location.assign(url);
+        }
+      } catch (_) {
+        window.location.assign(url);
+      }
+    }
+
     function buildWhatsAppUrl(productName, price) {
       const message =
         "مرحبًا، أرغب في طلب المنتج التالي من متجر اليماني 🇾🇪:\n\n" +
@@ -1774,13 +1797,13 @@
     document.getElementById("year").textContent = new Date().getFullYear();
   </script>
 
-    <script defer src="https://cdn.botpress.cloud/webchat/v3.7/inject.js"></script>
-<script src="https://files.bpcontent.cloud/2026/11/29/12/20261129125657-H8N1SIU1.js" defer></script>
-<script>
-  document.querySelectorAll('.product-image').forEach(function (img) {
-    function done() { img.parentElement.classList.add('loaded'); }
-    if (img.complete) done(); else { img.addEventListener('load', done); img.addEventListener('error', done); }
-  });
-</script>
+  <script defer src="https://cdn.botpress.cloud/webchat/v3.7/inject.js"></script>
+  <script src="https://files.bpcontent.cloud/2026/11/29/12/20261129125657-H8N1SIU1.js" defer></script>
+  <script>
+    document.querySelectorAll('.product-image').forEach(function (img) {
+      function done() { img.parentElement.classList.add('loaded'); }
+      if (img.complete) done(); else { img.addEventListener('load', done); img.addEventListener('error', done); }
+    });
+  </script>
 </body>
 </html>
